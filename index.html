@@ -1,0 +1,3400 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover" />
+  <meta name="theme-color" content="#0a0e17" />
+  <title>The Hindu Editorial Daily Portal • Date-wise English Mastery</title>
+  
+  <!-- Google Fonts: Outfit, Inter, Noto Sans Devanagari, Plus Jakarta Sans, Fira Code -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  
+  <!-- FontAwesome 6 Free/Pro Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <style>
+    /* ==========================================================================
+       CSS VARIABLES & ADVANCED THEMES
+       ========================================================================== */
+    :root {
+      --bg-base: #070a11;
+      --bg-surface: #0e1422;
+      --bg-card: rgba(18, 26, 44, 0.78);
+      --bg-card-hover: rgba(26, 37, 62, 0.95);
+      --bg-card-solid: #131b2e;
+      --bg-input: #0a0f1d;
+      
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --border-focus: rgba(99, 102, 241, 0.5);
+      --border-accent: rgba(99, 102, 241, 0.25);
+      
+      --text-primary: #f8fafc;
+      --text-secondary: #94a3b8;
+      --text-muted: #64748b;
+      
+      --primary: #6366f1;
+      --primary-light: #818cf8;
+      --primary-gradient: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);
+      --primary-glow: rgba(99, 102, 241, 0.3);
+      
+      --gold: #f59e0b;
+      --gold-light: #fbbf24;
+      --gold-gradient: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+      --gold-bg: rgba(245, 158, 11, 0.12);
+      --gold-border: rgba(245, 158, 11, 0.35);
+      
+      --success: #10b981;
+      --success-bg: rgba(16, 185, 129, 0.12);
+      --success-border: rgba(16, 185, 129, 0.35);
+      
+      --danger: #ef4444;
+      --danger-bg: rgba(239, 68, 68, 0.12);
+      --danger-border: rgba(239, 68, 68, 0.35);
+      
+      --cyan: #06b6d4;
+      --cyan-bg: rgba(6, 182, 212, 0.12);
+      --cyan-border: rgba(6, 182, 212, 0.35);
+      
+      --pink: #ec4899;
+      --pink-bg: rgba(236, 72, 153, 0.12);
+      
+      --purple: #a855f7;
+      --purple-bg: rgba(168, 85, 247, 0.12);
+      
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --radius-xl: 28px;
+      
+      --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.35);
+      --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.45);
+      --shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.6);
+      --shadow-glow: 0 0 25px rgba(99, 102, 241, 0.25);
+      
+      --font-body: 'Inter', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-display: 'Outfit', sans-serif;
+      --font-hindi: 'Noto Sans Devanagari', sans-serif;
+      --font-mono: 'Fira Code', monospace;
+      
+      --nav-height: 64px;
+      --bottom-bar-height: 64px;
+      --font-scale: 1;
+    }
+
+    [data-theme="light"] {
+      --bg-base: #f1f5f9;
+      --bg-surface: #ffffff;
+      --bg-card: rgba(255, 255, 255, 0.88);
+      --bg-card-hover: rgba(255, 255, 255, 0.98);
+      --bg-card-solid: #ffffff;
+      --bg-input: #f8fafc;
+      --border-subtle: rgba(0, 0, 0, 0.08);
+      --border-focus: rgba(99, 102, 241, 0.5);
+      --border-accent: rgba(99, 102, 241, 0.2);
+      --text-primary: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #94a3b8;
+      --gold-bg: #fef3c7;
+      --gold-border: #fcd34d;
+      --success-bg: #dcfce7;
+      --success-border: #86efac;
+      --danger-bg: #fee2e2;
+      --danger-border: #fca5a5;
+      --cyan-bg: #cffafe;
+      --cyan-border: #67e8f9;
+      --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.04);
+      --shadow-md: 0 10px 25px rgba(0, 0, 0, 0.06);
+      --shadow-lg: 0 20px 40px rgba(0, 0, 0, 0.08);
+      --shadow-glow: 0 0 25px rgba(99, 102, 241, 0.12);
+    }
+
+    [data-theme="sepia"] {
+      --bg-base: #f7f1e3;
+      --bg-surface: #efe5cf;
+      --bg-card: rgba(243, 233, 214, 0.88);
+      --bg-card-hover: #faeed7;
+      --bg-card-solid: #faeed7;
+      --bg-input: #fbf5e6;
+      --border-subtle: rgba(120, 80, 40, 0.15);
+      --text-primary: #2d2416;
+      --text-secondary: #5c4d37;
+      --text-muted: #8c7b64;
+      --primary: #965a25;
+      --primary-light: #b87333;
+      --primary-gradient: linear-gradient(135deg, #965a25 0%, #c47d38 100%);
+    }
+
+    [data-theme="oled"] {
+      --bg-base: #000000;
+      --bg-surface: #050505;
+      --bg-card: rgba(12, 12, 12, 0.95);
+      --bg-card-hover: #141414;
+      --bg-card-solid: #0d0d0d;
+      --bg-input: #080808;
+      --border-subtle: rgba(255, 255, 255, 0.12);
+      --shadow-sm: none;
+      --shadow-md: 0 4px 20px rgba(0, 0, 0, 0.9);
+    }
+
+    /* ==========================================================================
+       GLOBAL BASE STYLES
+       ========================================================================== */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: calc(16px * var(--font-scale));
+    }
+
+    body {
+      font-family: var(--font-body);
+      background-color: var(--bg-base);
+      color: var(--text-primary);
+      line-height: 1.65;
+      transition: background-color 0.3s cubic-bezier(0.4, 0, 0.2, 1), color 0.3s ease;
+      overflow-x: hidden;
+      padding-bottom: calc(var(--bottom-bar-height) + 28px);
+    }
+
+    .ambient-bg {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+    .ambient-orb-1 {
+      position: absolute;
+      top: -150px;
+      right: -100px;
+      width: 500px;
+      height: 500px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(99, 102, 241, 0.15) 0%, rgba(0, 0, 0, 0) 70%);
+      filter: blur(40px);
+    }
+
+    .ambient-orb-2 {
+      position: absolute;
+      bottom: 20%;
+      left: -150px;
+      width: 450px;
+      height: 450px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(245, 158, 11, 0.1) 0%, rgba(0, 0, 0, 0) 70%);
+      filter: blur(50px);
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 16px 14px;
+      position: relative;
+      z-index: 1;
+    }
+
+    @media (min-width: 768px) {
+      .container {
+        padding: 24px 20px;
+      }
+    }
+
+    /* ==========================================================================
+       DATE-WISE SYSTEMIC NAVIGATION & TOP BAR
+       ========================================================================== */
+    .portal-top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      background: var(--bg-card);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 14px 18px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .portal-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .portal-logo-icon {
+      background: var(--primary-gradient);
+      color: #fff;
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      box-shadow: var(--shadow-glow);
+    }
+
+    .portal-title-text {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: 1.25rem;
+      color: var(--text-primary);
+      letter-spacing: -0.4px;
+    }
+
+    .portal-title-sub {
+      font-size: 0.72rem;
+      color: var(--text-secondary);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .portal-actions-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .streak-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.2) 0%, rgba(239, 68, 68, 0.2) 100%);
+      color: #f59e0b;
+      border: 1px solid var(--gold-border);
+      padding: 5px 12px;
+      border-radius: 50px;
+      font-weight: 800;
+      font-size: 0.8rem;
+    }
+
+    .icon-btn {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: 0.95rem;
+      transition: all 0.2s ease;
+    }
+
+    .icon-btn:hover, .icon-btn:active {
+      color: var(--primary-light);
+      border-color: var(--primary);
+      transform: translateY(-2px);
+    }
+
+    /* Date Selector Carousel Panel */
+    .date-selector-panel {
+      background: var(--bg-card);
+      backdrop-filter: blur(20px);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 16px 18px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .date-panel-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .date-panel-title {
+      font-family: var(--font-display);
+      font-size: 0.95rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: var(--gold-light);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .date-nav-controls {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .date-scroll-track {
+      display: flex;
+      gap: 10px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      scrollbar-width: thin;
+    }
+
+    .date-scroll-track::-webkit-scrollbar {
+      height: 4px;
+    }
+
+    .date-scroll-track::-webkit-scrollbar-thumb {
+      background: var(--border-accent);
+      border-radius: 10px;
+    }
+
+    .date-card-btn {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 10px 16px;
+      min-width: 120px;
+      text-align: left;
+      cursor: pointer;
+      transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      flex-shrink: 0;
+    }
+
+    .date-card-btn:hover {
+      border-color: var(--border-focus);
+      transform: translateY(-2px);
+    }
+
+    .date-card-btn.active {
+      background: var(--primary-gradient);
+      border-color: transparent;
+      box-shadow: var(--shadow-glow);
+    }
+
+    .date-card-btn.active .date-day-name,
+    .date-card-btn.active .date-num,
+    .date-card-btn.active .date-status-tag {
+      color: #ffffff !important;
+    }
+
+    .date-day-name {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      color: var(--text-muted);
+    }
+
+    .date-num {
+      font-family: var(--font-display);
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      line-height: 1.2;
+    }
+
+    .date-status-tag {
+      font-size: 0.68rem;
+      font-weight: 700;
+      color: var(--gold-light);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      margin-top: 2px;
+    }
+
+    /* Active Edition Banner Header */
+    .active-edition-hero {
+      background: var(--bg-card);
+      backdrop-filter: blur(16px);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 22px 20px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow-md);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .active-edition-hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: var(--primary-gradient);
+    }
+
+    .edition-meta-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .badge-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 12px;
+      border-radius: 50px;
+      font-size: 0.76rem;
+      font-weight: 700;
+    }
+
+    .edition-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.4rem, 4.5vw, 2.2rem);
+      font-weight: 900;
+      letter-spacing: -0.6px;
+      line-height: 1.2;
+      margin-bottom: 6px;
+      color: var(--text-primary);
+    }
+
+    .edition-subtitle {
+      font-size: clamp(0.85rem, 2.6vw, 1rem);
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    .completion-toggle-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .btn-complete-day {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      padding: 7px 16px;
+      border-radius: 50px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s ease;
+    }
+
+    .btn-complete-day.completed {
+      background: var(--success-bg);
+      color: #34d399;
+      border-color: var(--success-border);
+    }
+
+    /* Navigation Tabs */
+    .tab-nav-wrapper {
+      position: sticky;
+      top: 10px;
+      z-index: 100;
+      margin-bottom: 20px;
+    }
+
+    .tab-nav-container {
+      background: var(--bg-card);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+      border: 1px solid var(--border-accent);
+      border-radius: var(--radius-lg);
+      padding: 8px 10px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .tab-nav-container::-webkit-scrollbar {
+      display: none;
+    }
+
+    .tab-btn {
+      white-space: nowrap;
+      background: transparent;
+      border: 1px solid transparent;
+      color: var(--text-secondary);
+      padding: 9px 16px;
+      border-radius: 50px;
+      font-family: var(--font-body);
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .tab-btn:hover {
+      color: var(--text-primary);
+      background: rgba(255, 255, 255, 0.04);
+    }
+
+    .tab-btn.active {
+      background: var(--primary-gradient);
+      color: #ffffff;
+      box-shadow: var(--shadow-glow);
+      border-color: transparent;
+    }
+
+    /* Search & Filter Bar Component */
+    .search-filter-panel {
+      background: var(--bg-card);
+      backdrop-filter: blur(16px);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .search-input-wrap {
+      position: relative;
+      width: 100%;
+    }
+
+    .search-input-wrap i {
+      position: absolute;
+      left: 16px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+      font-size: 1rem;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 13px 44px 13px 46px;
+      background: var(--bg-input);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      color: var(--text-primary);
+      font-family: var(--font-body);
+      font-size: 0.94rem;
+      outline: none;
+      transition: all 0.2s ease;
+    }
+
+    .search-input:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px var(--primary-glow);
+    }
+
+    .search-clear-btn {
+      position: absolute;
+      right: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      cursor: pointer;
+      font-size: 0.9rem;
+      display: none;
+    }
+
+    .filter-chips-row {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 2px;
+      scrollbar-width: none;
+    }
+
+    .filter-chips-row::-webkit-scrollbar {
+      display: none;
+    }
+
+    .filter-pill {
+      white-space: nowrap;
+      background: var(--bg-surface);
+      color: var(--text-secondary);
+      border: 1px solid var(--border-subtle);
+      padding: 6px 14px;
+      border-radius: 50px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s ease;
+    }
+
+    .filter-pill.active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    /* Tab Content View Wrapper */
+    .tab-view-content {
+      display: none;
+      animation: fadeInView 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .tab-view-content.active {
+      display: block;
+    }
+
+    @keyframes fadeInView {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ==========================================================================
+       MODULE 1: CORE VOCABULARY CARDS
+       ========================================================================== */
+    .word-card {
+      background: var(--bg-card);
+      backdrop-filter: blur(16px);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 22px 18px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow-sm);
+      transition: border-color 0.25s ease, transform 0.25s ease;
+      position: relative;
+    }
+
+    .word-card:hover {
+      border-color: var(--border-focus);
+    }
+
+    .word-header-bar {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .word-main-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .word-title-wrap {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .word-index-badge {
+      background: var(--primary-gradient);
+      color: #ffffff;
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 1.1rem;
+      box-shadow: var(--shadow-glow);
+    }
+
+    .word-heading {
+      font-family: var(--font-display);
+      font-size: clamp(1.45rem, 4.5vw, 2.1rem);
+      font-weight: 900;
+      color: var(--text-primary);
+      letter-spacing: -0.5px;
+      line-height: 1.1;
+    }
+
+    .word-phonetic {
+      font-family: var(--font-mono);
+      font-size: 0.85rem;
+      color: var(--cyan);
+      background: var(--cyan-bg);
+      border: 1px solid var(--cyan-border);
+      padding: 3px 10px;
+      border-radius: 6px;
+    }
+
+    .word-tool-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .tool-btn {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: 0.95rem;
+      transition: all 0.2s ease;
+    }
+
+    .tool-btn:hover, .tool-btn:active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+      transform: scale(0.95);
+    }
+
+    .tool-btn.bookmarked {
+      color: var(--gold-light);
+      background: var(--gold-bg);
+      border-color: var(--gold-border);
+    }
+
+    .word-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .pos-tag {
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      padding: 4px 10px;
+      border-radius: 50px;
+      background: var(--purple-bg);
+      color: #c084fc;
+      border: 1px solid rgba(168, 85, 247, 0.3);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .hindi-pill {
+      font-family: var(--font-hindi);
+      font-size: clamp(0.96rem, 3.2vw, 1.18rem);
+      font-weight: 700;
+      color: var(--gold-light);
+      background: var(--gold-bg);
+      border: 1px solid var(--gold-border);
+      padding: 6px 14px;
+      border-radius: var(--radius-sm);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      line-height: 1.4;
+    }
+
+    .word-grid-2col {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+
+    @media (min-width: 768px) {
+      .word-grid-2col {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .info-pane {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .pane-header {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      font-weight: 800;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .pane-text {
+      font-size: 0.96rem;
+      font-weight: 500;
+      color: var(--text-primary);
+      line-height: 1.55;
+    }
+
+    .example-quote-box {
+      background: rgba(99, 102, 241, 0.05);
+      border-left: 3px solid var(--primary);
+      padding: 12px 14px;
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      margin-top: 10px;
+      font-size: 0.92rem;
+      font-style: italic;
+      color: var(--text-primary);
+    }
+
+    .example-quote-box span.hl {
+      color: var(--gold-light);
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .teacher-note-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--gold-bg);
+      color: var(--gold-light);
+      border: 1px dashed var(--gold-border);
+      padding: 5px 10px;
+      border-radius: 6px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-top: 10px;
+      line-height: 1.4;
+    }
+
+    .syn-ant-container {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    @media (min-width: 600px) {
+      .syn-ant-container {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .syn-box {
+      background: var(--success-bg);
+      border: 1px solid var(--success-border);
+      border-radius: var(--radius-md);
+      padding: 14px;
+    }
+
+    .ant-box {
+      background: var(--danger-bg);
+      border: 1px solid var(--danger-border);
+      border-radius: var(--radius-md);
+      padding: 14px;
+    }
+
+    .tag-flow {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 8px;
+    }
+
+    .syn-badge {
+      background: rgba(16, 185, 129, 0.2);
+      color: #34d399;
+      border: 1px solid rgba(16, 185, 129, 0.4);
+      padding: 4px 11px;
+      border-radius: 50px;
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+
+    .ant-badge {
+      background: rgba(239, 68, 68, 0.2);
+      color: #f87171;
+      border: 1px solid rgba(239, 68, 68, 0.4);
+      padding: 4px 11px;
+      border-radius: 50px;
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+
+    .hw-badge-style {
+      background: var(--gold-bg) !important;
+      color: var(--gold-light) !important;
+      border: 1px dashed var(--gold-border) !important;
+    }
+
+    .hw-cluster-card {
+      background: linear-gradient(145deg, rgba(245, 158, 11, 0.05) 0%, rgba(99, 102, 241, 0.05) 100%);
+      border: 1px solid var(--gold-border);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      margin-top: 16px;
+    }
+
+    .hw-accordion-btn {
+      width: 100%;
+      background: transparent;
+      border: none;
+      color: inherit;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      text-align: left;
+      padding: 4px 0;
+    }
+
+    .hw-cluster-title {
+      font-family: var(--font-display);
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: var(--gold-light);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .hw-count-badge {
+      background: var(--gold-gradient);
+      color: #000000;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 50px;
+      font-size: 0.74rem;
+    }
+
+    .hw-accordion-icon {
+      transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      color: var(--gold-light);
+      font-size: 1.1rem;
+    }
+
+    .hw-accordion-btn.collapsed .hw-accordion-icon {
+      transform: rotate(-90deg);
+    }
+
+    .hw-accordion-content {
+      margin-top: 14px;
+      transition: all 0.3s ease;
+    }
+
+    .hw-accordion-btn.collapsed + .hw-accordion-content {
+      display: none;
+    }
+
+    .mini-vocab-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 680px) {
+      .mini-vocab-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (min-width: 1040px) {
+      .mini-vocab-grid {
+        grid-template-columns: 1fr 1fr 1fr;
+      }
+    }
+
+    .mini-vocab-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      transition: all 0.2s ease;
+    }
+
+    .mini-vocab-card:hover {
+      border-color: var(--border-accent);
+      transform: translateY(-2px);
+    }
+
+    .mini-vocab-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .mini-word {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 1.02rem;
+      color: var(--cyan);
+    }
+
+    .mini-hindi {
+      font-family: var(--font-hindi);
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--gold-light);
+      text-align: right;
+    }
+
+    .mini-eng {
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+      line-height: 1.45;
+    }
+
+    .mini-idiom-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    @media (min-width: 680px) {
+      .mini-idiom-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .mini-idiom-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      transition: all 0.2s ease;
+    }
+
+    .mini-idiom-card:hover {
+      border-color: var(--border-accent);
+    }
+
+    .mini-idiom-phrase {
+      font-family: var(--font-display);
+      font-size: 1.02rem;
+      font-weight: 800;
+      color: #a5b4fc;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .mini-idiom-eng {
+      font-size: 0.85rem;
+      color: var(--text-primary);
+      line-height: 1.4;
+    }
+
+    .mini-idiom-hin {
+      font-family: var(--font-hindi);
+      font-size: 0.84rem;
+      color: var(--gold-light);
+      font-weight: 600;
+    }
+
+    /* ==========================================================================
+       STORIES & DECKS STYLING
+       ========================================================================== */
+    .story-card-wrapper {
+      background: var(--bg-card);
+      backdrop-filter: blur(16px);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 24px 20px;
+      margin-bottom: 28px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .story-hero-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .story-hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.25rem, 3.5vw, 1.75rem);
+      font-weight: 800;
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .story-body-box {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 20px 18px;
+      line-height: 1.95;
+      font-size: 1.02rem;
+      color: var(--text-primary);
+      margin-bottom: 18px;
+    }
+
+    .story-word-btn {
+      background: rgba(99, 102, 241, 0.18);
+      color: #c7d2fe;
+      border: none;
+      border-bottom: 2px solid var(--primary);
+      padding: 2px 7px;
+      border-radius: 4px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-block;
+      margin: 2px 1px;
+      transition: all 0.2s ease;
+      font-family: inherit;
+      font-size: inherit;
+    }
+
+    .story-word-btn:hover, .story-word-btn:active {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .story-tag-hw {
+      font-size: 0.75rem;
+      background: var(--gold-bg);
+      color: var(--gold-light);
+      border: 1px dashed var(--gold-border);
+      padding: 1px 7px;
+      border-radius: 4px;
+      margin-left: 4px;
+      vertical-align: middle;
+      font-family: var(--font-hindi);
+      font-weight: 600;
+    }
+
+    .moral-banner {
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.1) 0%, rgba(99, 102, 241, 0.08) 100%);
+      border-left: 4px solid var(--gold-light);
+      border-radius: 0 var(--radius-md) var(--radius-md) 0;
+      padding: 16px 18px;
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .moral-icon {
+      color: var(--gold-light);
+      font-size: 1.4rem;
+      margin-top: 3px;
+    }
+
+    .moral-heading {
+      font-size: 0.82rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: var(--gold-light);
+      margin-bottom: 4px;
+    }
+
+    .moral-desc {
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      line-height: 1.5;
+    }
+
+    .master-grid-2col {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    @media (min-width: 720px) {
+      .master-grid-2col {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .deck-card {
+      background: var(--bg-card);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      transition: all 0.2s ease;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .deck-card:hover {
+      border-color: var(--border-focus);
+      transform: translateY(-2px);
+    }
+
+    .deck-card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .deck-card-term {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--cyan);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .deck-card-hindi {
+      font-family: var(--font-hindi);
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--gold-light);
+      background: var(--gold-bg);
+      border: 1px solid var(--gold-border);
+      padding: 3px 10px;
+      border-radius: 6px;
+    }
+
+    .deck-card-eng {
+      font-size: 0.92rem;
+      color: var(--text-primary);
+      line-height: 1.55;
+    }
+
+    .deck-card-example {
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+      font-style: italic;
+      background: rgba(0, 0, 0, 0.2);
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      border-left: 2px solid var(--primary);
+    }
+
+    /* ==========================================================================
+       EDITORIAL SKIMMING & RC STYLING
+       ========================================================================== */
+    .article-container {
+      background: var(--bg-card);
+      backdrop-filter: blur(16px);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 24px 20px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .article-headline {
+      font-family: var(--font-display);
+      font-size: clamp(1.4rem, 4vw, 2.1rem);
+      font-weight: 900;
+      color: var(--gold-light);
+      margin-bottom: 16px;
+      line-height: 1.3;
+    }
+
+    .article-paragraph {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      margin-bottom: 16px;
+      line-height: 1.9;
+      font-size: 1.02rem;
+      color: var(--text-primary);
+    }
+
+    .annotated-editorial-word {
+      background: rgba(99, 102, 241, 0.18);
+      color: #c7d2fe;
+      border-bottom: 2px solid var(--primary);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-weight: 700;
+      display: inline-block;
+      margin: 1px 0;
+      cursor: pointer;
+    }
+
+    .annotated-editorial-word:hover {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .rc-question-pane {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 20px 18px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .rc-q-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 14px;
+      line-height: 1.55;
+    }
+
+    .rc-option-group {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .rc-option-row {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      font-size: 0.92rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .rc-option-row:hover {
+      border-color: var(--border-focus);
+      background: rgba(255, 255, 255, 0.04);
+    }
+
+    .rc-option-row.correct-picked {
+      background: var(--success-bg);
+      border-color: var(--success-border);
+      color: #86efac;
+      font-weight: 700;
+    }
+
+    .rc-option-row.wrong-picked {
+      background: var(--danger-bg);
+      border-color: var(--danger-border);
+      color: #fca5a5;
+    }
+
+    .action-reveal-btn {
+      background: transparent;
+      border: 1px dashed var(--gold-light);
+      color: var(--gold-light);
+      padding: 7px 16px;
+      border-radius: 6px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.2s ease;
+    }
+
+    .action-reveal-btn:hover {
+      background: var(--gold-bg);
+    }
+
+    .rc-explanation-card {
+      display: none;
+      background: var(--success-bg);
+      border: 1px solid var(--success-border);
+      padding: 14px 16px;
+      border-radius: var(--radius-sm);
+      margin-top: 12px;
+      font-size: 0.92rem;
+      line-height: 1.6;
+      color: var(--text-primary);
+    }
+
+    /* ==========================================================================
+       GRAMMAR & SPOT ERROR STYLING
+       ========================================================================== */
+    .error-spot-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .error-card-top-title {
+      font-size: 1.02rem;
+      font-weight: 800;
+      color: var(--cyan);
+      margin-bottom: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .error-part-row {
+      padding: 8px 12px;
+      margin: 4px 0;
+      font-family: var(--font-mono);
+      font-size: 0.94rem;
+      border-radius: 6px;
+      background: var(--bg-surface);
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .error-part-row:hover {
+      border-color: var(--border-subtle);
+    }
+
+    .error-part-row.error-highlight {
+      background: var(--danger-bg);
+      border-color: var(--danger-border);
+      color: #fca5a5;
+    }
+
+    .error-part-row.correct-highlight {
+      background: var(--success-bg);
+      border-color: var(--success-border);
+      color: #86efac;
+    }
+
+    .error-explanation-badge {
+      display: inline-block;
+      margin-top: 12px;
+      background: var(--success-bg);
+      border: 1px solid var(--success-border);
+      color: #34d399;
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+      font-size: 0.9rem;
+      font-weight: 700;
+      line-height: 1.5;
+    }
+
+    .golden-rule-banner {
+      background: linear-gradient(145deg, rgba(99, 102, 241, 0.1) 0%, rgba(245, 158, 11, 0.1) 100%);
+      border: 1px solid var(--border-accent);
+      border-left: 5px solid var(--primary);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      margin-top: 24px;
+    }
+
+    .golden-rule-title {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--gold-light);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    /* ==========================================================================
+       QUIZ ARENA STYLING
+       ========================================================================== */
+    .quiz-arena-header {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      margin-bottom: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .quiz-score-badge {
+      background: var(--primary-gradient);
+      color: #ffffff;
+      padding: 6px 16px;
+      border-radius: 50px;
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 1rem;
+      box-shadow: var(--shadow-glow);
+    }
+
+    .word-bank-tray {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-accent);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      margin-bottom: 20px;
+    }
+
+    .word-bank-title {
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: var(--gold-light);
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .word-chips-pool {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .bank-chip {
+      background: rgba(99, 102, 241, 0.15);
+      color: #c7d2fe;
+      border: 1px solid rgba(99, 102, 241, 0.3);
+      padding: 5px 12px;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .bank-chip:hover {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .fill-quiz-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 18px 16px;
+      margin-bottom: 14px;
+      transition: all 0.2s ease;
+    }
+
+    .fill-quiz-item:hover {
+      border-color: var(--border-accent);
+    }
+
+    .fill-sentence-text {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      line-height: 1.6;
+      margin-bottom: 12px;
+    }
+
+    .fill-input-field {
+      padding: 8px 12px;
+      background: var(--bg-input);
+      border: 1px solid var(--border-subtle);
+      border-radius: 6px;
+      color: var(--text-primary);
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 600;
+      width: 180px;
+      outline: none;
+    }
+
+    .fill-input-field:focus {
+      border-color: var(--primary);
+    }
+
+    .fill-input-field.correct {
+      border-color: var(--success);
+      background: var(--success-bg);
+      color: #34d399;
+    }
+
+    .fill-input-field.incorrect {
+      border-color: var(--danger);
+      background: var(--danger-bg);
+      color: #f87171;
+    }
+
+    .btn-quiz-check {
+      background: var(--primary-gradient);
+      color: #ffffff;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      cursor: pointer;
+      margin-left: 8px;
+    }
+
+    .fill-feedback-box {
+      display: none;
+      margin-top: 10px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      padding: 8px 12px;
+      border-radius: 6px;
+    }
+
+    /* ==========================================================================
+       MOBILE FLOATING BOTTOM NAVIGATION BAR
+       ========================================================================== */
+    .mobile-bottom-nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: var(--bottom-bar-height);
+      background: rgba(10, 14, 23, 0.94);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      z-index: 999;
+      padding: 0 6px;
+      box-shadow: 0 -4px 25px rgba(0, 0, 0, 0.5);
+    }
+
+    [data-theme="light"] .mobile-bottom-nav {
+      background: rgba(255, 255, 255, 0.94);
+      box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .bottom-nav-item {
+      background: transparent;
+      border: none;
+      color: var(--text-secondary);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      font-size: 0.7rem;
+      font-weight: 700;
+      cursor: pointer;
+      padding: 6px 8px;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      min-width: 52px;
+    }
+
+    .bottom-nav-item i {
+      font-size: 1.15rem;
+    }
+
+    .bottom-nav-item.active, .bottom-nav-item:active {
+      color: var(--primary-light);
+      transform: translateY(-2px);
+    }
+
+    /* Modal / Popups */
+    .word-modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.75);
+      backdrop-filter: blur(8px);
+      z-index: 1000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .word-modal-box {
+      background: var(--bg-card-solid);
+      border: 1px solid var(--border-accent);
+      border-radius: var(--radius-lg);
+      max-width: 480px;
+      width: 100%;
+      padding: 24px;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+      animation: modalSlide 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    @keyframes modalSlide {
+      from { transform: scale(0.9) translateY(20px); opacity: 0; }
+      to { transform: scale(1) translateY(0); opacity: 1; }
+    }
+
+    .modal-close-btn {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      font-size: 1.2rem;
+      cursor: pointer;
+    }
+
+    /* Toast Notification */
+    .toast-system {
+      position: fixed;
+      bottom: calc(var(--bottom-bar-height) + 16px);
+      left: 50%;
+      transform: translateX(-50%) translateY(40px);
+      background: var(--bg-card-solid);
+      color: var(--text-primary);
+      border: 1px solid var(--border-accent);
+      padding: 11px 22px;
+      border-radius: 50px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      box-shadow: var(--shadow-lg);
+      z-index: 1100;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .toast-system.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Calendar Modal */
+    .calendar-modal-box {
+      background: var(--bg-card-solid);
+      border: 1px solid var(--border-accent);
+      border-radius: var(--radius-lg);
+      max-width: 520px;
+      width: 100%;
+      padding: 24px;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+    }
+
+    .date-archive-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 16px;
+      max-height: 350px;
+      overflow-y: auto;
+      padding-right: 4px;
+    }
+
+    .archive-day-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      padding: 12px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .archive-day-card:hover {
+      border-color: var(--primary);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Ambient Light Effects -->
+  <div class="ambient-bg">
+    <div class="ambient-orb-1"></div>
+    <div class="ambient-orb-2"></div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast-system">
+    <i class="fa-solid fa-circle-check" style="color: var(--success);" id="toastIcon"></i>
+    <span id="toastMsg">Action completed successfully!</span>
+  </div>
+
+  <!-- Quick Word Info Modal -->
+  <div id="wordModal" class="word-modal-overlay" onclick="closeWordModal(event)">
+    <div class="word-modal-box" onclick="event.stopPropagation()">
+      <button class="modal-close-btn" onclick="closeWordModal()"><i class="fa-solid fa-xmark"></i></button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- Calendar Archive Modal -->
+  <div id="calendarModal" class="word-modal-overlay" onclick="closeCalendarModal(event)">
+    <div class="calendar-modal-box" onclick="event.stopPropagation()">
+      <button class="modal-close-btn" onclick="closeCalendarModal()"><i class="fa-solid fa-xmark"></i></button>
+      <h3 style="font-family:var(--font-display); font-size:1.3rem; color:var(--gold-light); display:flex; align-items:center; gap:8px;">
+        <i class="fa-solid fa-calendar-days"></i> Daily Editorial Notes Archive
+      </h3>
+      <p style="font-size:0.85rem; color:var(--text-secondary); margin-top:4px;">Select any date to load that day's complete master notes.</p>
+      
+      <div class="date-archive-grid" id="dateArchiveList">
+        <!-- Injected via JavaScript -->
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+
+    <!-- =========================================================================
+         TOP SYSTEMIC PORTAL HEADER
+         ========================================================================= -->
+    <header class="portal-top-bar">
+      <div class="portal-brand">
+        <div class="portal-logo-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+        <div>
+          <div class="portal-title-text">Nimisha Bansal Editorial Hub</div>
+          <div class="portal-title-sub">Daily Date-wise English Mastery Suite</div>
+        </div>
+      </div>
+
+      <div class="portal-actions-group">
+        <div class="streak-badge" title="Daily Study Streak">
+          <i class="fa-solid fa-fire"></i> <span id="streakCount">1</span> Day Streak
+        </div>
+        <button class="icon-btn" onclick="openCalendarModal()" title="Browse All Dates Archive"><i class="fa-solid fa-calendar-days"></i></button>
+        <button class="icon-btn" onclick="cycleTheme()" title="Switch Theme" id="themeBtn"><i class="fa-solid fa-moon"></i></button>
+        <button class="icon-btn" onclick="adjustFontSize(-0.05)" title="A-"><i class="fa-solid fa-font" style="font-size: 0.75rem;">-</i></button>
+        <button class="icon-btn" onclick="adjustFontSize(0.05)" title="A+"><i class="fa-solid fa-font" style="font-size: 0.95rem;">+</i></button>
+        <button class="icon-btn" onclick="window.print()" title="Print / PDF"><i class="fa-solid fa-file-pdf"></i></button>
+      </div>
+    </header>
+
+    <!-- =========================================================================
+         DATE SELECTOR CAROUSEL (SWIPE / CLICK DATES)
+         ========================================================================= -->
+    <section class="date-selector-panel">
+      <div class="date-panel-header">
+        <div class="date-panel-title">
+          <i class="fa-solid fa-calendar-check"></i> Choose Daily Edition
+        </div>
+        <div class="date-nav-controls">
+          <button class="action-reveal-btn" onclick="navigateDate(-1)"><i class="fa-solid fa-chevron-left"></i> Prev Day</button>
+          <button class="action-reveal-btn" onclick="navigateDate(1)">Next Day <i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+      </div>
+
+      <div class="date-scroll-track" id="dateScrollTrack">
+        <!-- Dynamically rendered date cards -->
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         ACTIVE EDITION HERO HEADER
+         ========================================================================= -->
+    <section class="active-edition-hero" id="activeEditionHero">
+      <div class="edition-meta-row">
+        <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+          <span class="badge-tag" style="background: var(--gold-bg); color: var(--gold-light); border: 1px solid var(--gold-border);">
+            <i class="fa-solid fa-calendar-day"></i> <span id="heroDateDisplay">31st August 2026</span>
+          </span>
+          <span class="badge-tag" style="background: var(--primary-gradient); color: #fff;">
+            <i class="fa-solid fa-bolt"></i> Daily Master Edition
+          </span>
+          <span class="badge-tag" style="background: var(--danger-bg); color: #f87171; border: 1px solid var(--danger-border);">
+            <i class="fa-solid fa-video"></i> 8 AM Live Class Notes
+          </span>
+        </div>
+
+        <button class="btn-complete-day" id="btnMarkComplete" onclick="toggleDateCompletion()">
+          <i class="fa-regular fa-circle-check"></i> Mark as Completed
+        </button>
+      </div>
+
+      <h1 class="edition-title" id="heroEditionTitle">The Hindu Editorial Analysis & Vocab Mastery</h1>
+      <p class="edition-subtitle" id="heroEditionSubtitle">
+        Complete 10 Core Words, 50 Hinder Synonyms, 40+ Bounty Universe, 45+ Rage Cluster, 2 Contextual Stories, OWS, Phrasal Verbs, Fixed Idioms, WTC Skimming RC & Grammar Errors.
+      </p>
+
+      <div class="completion-toggle-wrap">
+        <span style="font-size: 0.75rem; text-transform: uppercase; font-weight: 700; color: var(--text-muted);">Target Exams:</span>
+        <div style="display: flex; gap: 6px; flex-wrap: wrap;" id="heroExamBadges">
+          <!-- Injected via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         STICKY NAVIGATION TABS
+         ========================================================================= -->
+    <div class="tab-nav-wrapper">
+      <nav class="tab-nav-container">
+        <button class="tab-btn active" onclick="switchTab('vocab')"><i class="fa-solid fa-layer-group"></i> 10 Core Vocab & Clusters</button>
+        <button class="tab-btn" onclick="switchTab('stories')"><i class="fa-solid fa-book-journal-whills"></i> Contextual Stories</button>
+        <button class="tab-btn" onclick="switchTab('deck')"><i class="fa-solid fa-cube"></i> OWS, Phrasal & Idioms</button>
+        <button class="tab-btn" onclick="switchTab('editorial')"><i class="fa-solid fa-newspaper"></i> Editorial Skimming & RC</button>
+        <button class="tab-btn" onclick="switchTab('grammar')"><i class="fa-solid fa-spell-check"></i> Grammar & Error Lab</button>
+        <button class="tab-btn" onclick="switchTab('quiz')"><i class="fa-solid fa-clipboard-question"></i> Practice Quiz Arena</button>
+        <button class="tab-btn" onclick="switchTab('bookmarks')"><i class="fa-solid fa-star"></i> Starred Vault (<span id="savedCount">0</span>)</button>
+      </nav>
+    </div>
+
+    <!-- Search & Filter Controls -->
+    <div class="search-filter-panel">
+      <div class="search-input-wrap">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="search" class="search-input" id="globalSearchInput" placeholder="Search words, English/Hindi meaning, idioms, grammar rules..." oninput="handleGlobalSearch()" />
+        <button class="search-clear-btn" id="searchClearBtn" onclick="clearGlobalSearch()"><i class="fa-solid fa-circle-xmark"></i></button>
+      </div>
+
+      <div class="filter-chips-row">
+        <button class="filter-pill active" onclick="setWordFilter('all')"><i class="fa-solid fa-border-all"></i> All Items</button>
+        <button class="filter-pill" onclick="setWordFilter('verb')"><i class="fa-solid fa-bolt"></i> Verbs</button>
+        <button class="filter-pill" onclick="setWordFilter('noun')"><i class="fa-solid fa-cube"></i> Nouns</button>
+        <button class="filter-pill" onclick="setWordFilter('adj')"><i class="fa-solid fa-shapes"></i> Adjectives</button>
+        <button class="filter-pill" onclick="setWordFilter('handwritten')"><i class="fa-solid fa-pen-nib"></i> ✍️ Handwritten Notes</button>
+        <button class="filter-pill" onclick="setWordFilter('idiom')"><i class="fa-solid fa-lightbulb"></i> Idioms</button>
+      </div>
+    </div>
+
+    <!-- =========================================================================
+         TAB 1: 10 CORE VOCABULARY & MEGA CLUSTERS (DYNAMIC CONTAINER)
+         ========================================================================= -->
+    <div id="tab-vocab" class="tab-view-content active">
+      <div id="vocabContentContainer">
+        <!-- Rendered dynamically for active date -->
+      </div>
+    </div>
+
+    <!-- =========================================================================
+         TAB 2: CONTEXTUAL VOCAB STORIES (DYNAMIC CONTAINER)
+         ========================================================================= -->
+    <div id="tab-stories" class="tab-view-content">
+      <div id="storiesContentContainer">
+        <!-- Rendered dynamically for active date -->
+      </div>
+    </div>
+
+    <!-- =========================================================================
+         TAB 3: ONE-WORD SUBSTITUTIONS, PHRASAL VERBS & IDIOMS (DYNAMIC)
+         ========================================================================= -->
+    <div id="tab-deck" class="tab-view-content">
+      <div id="deckContentContainer">
+        <!-- Rendered dynamically for active date -->
+      </div>
+    </div>
+
+    <!-- =========================================================================
+         TAB 4: EDITORIAL SKIMMING & READING COMPREHENSION (DYNAMIC)
+         ========================================================================= -->
+    <div id="tab-editorial" class="tab-view-content">
+      <div id="editorialContentContainer">
+        <!-- Rendered dynamically for active date -->
+      </div>
+    </div>
+
+    <!-- =========================================================================
+         TAB 5: GRAMMAR & IDIOM SPOT-THE-ERROR LAB (DYNAMIC)
+         ========================================================================= -->
+    <div id="tab-grammar" class="tab-view-content">
+      <div id="grammarContentContainer">
+        <!-- Rendered dynamically for active date -->
+      </div>
+    </div>
+
+    <!-- =========================================================================
+         TAB 6: INTERACTIVE 10 FILL-IN-THE-BLANKS QUIZ ARENA (DYNAMIC)
+         ========================================================================= -->
+    <div id="tab-quiz" class="tab-view-content">
+      <div id="quizContentContainer">
+        <!-- Rendered dynamically for active date -->
+      </div>
+    </div>
+
+    <!-- =========================================================================
+         TAB 7: STARRED WORDS & BOOKMARKS
+         ========================================================================= -->
+    <div id="tab-bookmarks" class="tab-view-content">
+      <div style="background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); padding: 20px; margin-bottom: 20px; display: flex; justify-content: space-between; align-items: center;">
+        <div>
+          <h2 style="font-family: var(--font-display); font-size: 1.3rem; font-weight: 800; color: var(--gold-light);"><i class="fa-solid fa-star"></i> Starred Revision Deck</h2>
+          <p style="font-size: 0.85rem; color: var(--text-secondary);">Click the star icon on any vocabulary card across any date to save it here for rapid revision.</p>
+        </div>
+        <button class="action-reveal-btn" onclick="clearAllBookmarks()"><i class="fa-solid fa-trash"></i> Clear All</button>
+      </div>
+
+      <div id="bookmarkedWordsList" class="master-grid-2col">
+        <!-- Injected via JS -->
+      </div>
+    </div>
+
+  </div>
+
+  <!-- =========================================================================
+       FLOATING MOBILE BOTTOM NAVIGATION BAR
+       ========================================================================= -->
+  <nav class="mobile-bottom-nav">
+    <button class="bottom-nav-item active" onclick="switchTab('vocab')">
+      <i class="fa-solid fa-book-open"></i>
+      <span>Vocab</span>
+    </button>
+    <button class="bottom-nav-item" onclick="switchTab('stories')">
+      <i class="fa-solid fa-book-journal-whills"></i>
+      <span>Stories</span>
+    </button>
+    <button class="bottom-nav-item" onclick="switchTab('deck')">
+      <i class="fa-solid fa-cube"></i>
+      <span>Vault</span>
+    </button>
+    <button class="bottom-nav-item" onclick="switchTab('editorial')">
+      <i class="fa-solid fa-trophy"></i>
+      <span>RC Lab</span>
+    </button>
+    <button class="bottom-nav-item" onclick="switchTab('grammar')">
+      <i class="fa-solid fa-spell-check"></i>
+      <span>Grammar</span>
+    </button>
+    <button class="bottom-nav-item" onclick="switchTab('quiz')">
+      <i class="fa-solid fa-clipboard-question"></i>
+      <span>Quiz</span>
+    </button>
+  </nav>
+
+  <!-- =========================================================================
+       SYSTEMIC DATE-WISE DATABASE & JAVASCRIPT ENGINE
+       ========================================================================= -->
+  <script>
+    /* ==========================================================================
+       DATE REGISTRY (EASILY ADD NEW DATES HERE OR VIA JSON)
+       ========================================================================== */
+    const DAILY_DATABASE = {
+      "2026-08-31": {
+        dateId: "2026-08-31",
+        displayDate: "31st August 2026",
+        dayName: "Monday",
+        editionTitle: "The Hindu Editorial Analysis & Vocab Mastery",
+        editionSubtitle: "10 Core Words, 50 Hinder Synonyms, 40+ Bounty Universe, 45+ Rage Cluster, 2 Contextual Stories, OWS, Phrasal Verbs, Fixed Idioms, WTC Skimming RC & Grammar Errors.",
+        exams: ["Bank PO/Clerk", "SSC CGL", "UPSC", "State PSC", "CAT", "CDS/NDA", "Railways"],
+        
+        // 10 Core Vocab with Clusters
+        vocabList: [
+          {
+            id: "word-1",
+            index: 1,
+            word: "Waylaid",
+            phonetic: "(WAY-layd)",
+            pos: "Verb (Past / V2 / V3)",
+            hindi: "रास्ते में रोकना / बाधित करना",
+            definition: "Delayed, obstructed, or unexpectedly stopped, especially by an unforeseen obstacle, problem, or ambush.",
+            teacherNote: "Plan stalled midway before completion.",
+            example: "The government's reform agenda was <span class='hl'>waylaid</span> by prolonged political disagreements.",
+            exampleNote: "<em>reform agenda</em> = <strong>change</strong> hindered.",
+            synonyms: ["Ambushed", "Intercepted", "Obstructed"],
+            antonyms: ["Assisted", "Facilitated", "Expedited", "Aided ✍️"],
+            hasHw: true,
+            hwClusterTitle: "✍️ 50 Synonyms of Hinder & Obstruct (Slide 3)",
+            hwClusterCount: "50 Words",
+            hwWords: [
+              { num: 1, word: "Hinder", hindi: "बाधा डालना", eng: "To make it difficult for someone to do something." },
+              { num: 2, word: "Hamper", hindi: "रुकावट डालना", eng: "To impede progress or movement." },
+              { num: 3, word: "Obstruct", hindi: "मार्ग रोकना", eng: "To block passage or get in the way." },
+              { num: 4, word: "Impede", hindi: "अड़चन डालना", eng: "To delay or prevent someone by obstruction." },
+              { num: 5, word: "Inhibit", hindi: "धीमा करना / रोकना", eng: "To restrain or prevent a process." },
+              { num: 6, word: "Leash", hindi: "नियंत्रण में रखना", eng: "To restrain or tightly control." },
+              { num: 7, word: "Forbid", hindi: "मना करना", eng: "To order someone not to do something." },
+              { num: 8, word: "Rein in", hindi: "लगाम लगाना", eng: "To control or strictly limit." },
+              { num: 9, word: "Weaken", hindi: "कमजोर करना", eng: "To reduce power or strength." },
+              { num: 10, word: "Stymie", hindi: "गतिरोध पैदा करना", eng: "To prevent or hinder progress of a plan." },
+              { num: 11, word: "Encumber", hindi: "बोझ लादना", eng: "To burden so free action is difficult." },
+              { num: 12, word: "Foil", hindi: "विफल करना", eng: "To frustrate efforts or prevent success." },
+              { num: 13, word: "Deter", hindi: "डरा कर रोकना", eng: "To discourage via fear of consequences." },
+              { num: 14, word: "Discourage", hindi: "हौसला तोड़ना", eng: "To cause to lose enthusiasm." },
+              { num: 15, word: "Fetter", hindi: "बेड़ियों में जकड़ना", eng: "To chain up; restrict liberty." },
+              { num: 16, word: "Proscribe", hindi: "गैरकानूनी घोषित करना", eng: "To officially outlaw or forbid." },
+              { num: 17, word: "Constrain", hindi: "सीमित करना", eng: "To severely restrict activity." },
+              { num: 18, word: "Paralyze", hindi: "पंगु बना देना", eng: "To bring to complete standstill." },
+              { num: 19, word: "Stall", hindi: "अटकाना / देर करना", eng: "To deliberately delay progress." },
+              { num: 20, word: "Dissuade", hindi: "रोकने के लिए समझाना", eng: "To advise against doing something." },
+              { num: 21, word: "Contain", hindi: "फैलने से रोकना", eng: "To keep harmful things under control." },
+              { num: 22, word: "Check", hindi: "रोक लगाना", eng: "To slow down undesirable growth." },
+              { num: 23, word: "Curtail", hindi: "कम करना / काटना", eng: "To reduce in extent or quantity." },
+              { num: 24, word: "Thwart", hindi: "विफल करना", eng: "To prevent from accomplishing a goal." },
+              { num: 25, word: "Chain", hindi: "जंजीरों से बांधना", eng: "To confine forcefully." },
+              { num: 26, word: "Ban", hindi: "प्रतिबंध लगाना", eng: "To officially prohibit." },
+              { num: 27, word: "Debilitate", hindi: "दुर्बल करना", eng: "To make very weak and infirm." },
+              { num: 28, word: "Tie", hindi: "सीमित करना / बांधना", eng: "To restrict freedom of action." },
+              { num: 29, word: "Stonewall", hindi: "टालमटोल करना", eng: "To obstruct by refusing to cooperate." },
+              { num: 30, word: "Throttle", hindi: "दबाना / गला घोंटना", eng: "To attack or severely suppress progress." },
+              { num: 31, word: "Clog", hindi: "जाम करना", eng: "To block passage with matter." },
+              { num: 32, word: "Bind", hindi: "बाध्य करना", eng: "To restrict freedom of action." },
+              { num: 33, word: "Restrict", hindi: "सीमित करना", eng: "To put a limit on." },
+              { num: 34, word: "Restrain", hindi: "थामना / रोकना", eng: "To prevent from action." },
+              { num: 35, word: "Shackle", hindi: "पाबंदी लगाना", eng: "To chain up; limit freedom." },
+              { num: 36, word: "Bar", hindi: "वर्जित करना", eng: "To prevent entrance or action." },
+              { num: 37, word: "Undermine", hindi: "अंदर से कमजोर करना", eng: "To lessen effectiveness gradually." },
+              { num: 38, word: "Jam", hindi: "अटक जाना / फंसाना", eng: "To become stuck and inoperable." },
+              { num: 39, word: "Hobble", hindi: "बांधकर रोकना", eng: "To hamper progress; tie legs." },
+              { num: 40, word: "Balk", hindi: "अड़ जाना", eng: "To hesitate or refuse to proceed." },
+              { num: 41, word: "Prevent", hindi: "रोकथाम करना", eng: "To keep from happening." },
+              { num: 42, word: "Suppress", hindi: "दमन करना", eng: "To forcibly put an end to." },
+              { num: 43, word: "Bridle", hindi: "लगाम लगाना", eng: "To bring under control." },
+              { num: 44, word: "Prohibit", hindi: "निषेध करना", eng: "To forbid by law or rule." },
+              { num: 45, word: "Cede", hindi: "समर्पित करना", eng: "To surrender possession/control." },
+              { num: 46, word: "Cripple", hindi: "पंगु बनाना", eng: "To disable completely." },
+              { num: 47, word: "Saddle", hindi: "बोझ लादना", eng: "To burden with onerous duties." }
+            ],
+            hwIdioms: [
+              { phrase: "Put a spoke in the wheel", eng: "To deliberately disrupt someone's plans.", hin: "किसी के काम में टांग अड़ाना" },
+              { phrase: "Spanner in the works", eng: "An obstacle causing a plan to fail.", hin: "बने काम को बिगाड़ देना" },
+              { phrase: "Rain on someone's parade", eng: "To spoil someone's celebration/plans.", hin: "रंग में भंग डालना" },
+              { phrase: "Stand in the way", eng: "To act as an obstacle.", hin: "रास्ते का रोड़ा बनना" },
+              { phrase: "Put the brakes on", eng: "To slow down or stop a process.", hin: "गति पर रोक लगाना" },
+              { phrase: "Put a damper on", eng: "To reduce enthusiasm.", hin: "उत्साह पर पानी फेरना" },
+              { phrase: "Throw cold water on", eng: "To be negative about an idea.", hin: "योजना पर ठंडा पानी डालना" },
+              { phrase: "Clip someone's wings", eng: "To restrict someone's power/freedom.", hin: "किसी के पर कतरना" }
+            ]
+          },
+          {
+            id: "word-2",
+            index: 2,
+            word: "Bounty",
+            phonetic: "(BOWN-tee)",
+            pos: "Noun",
+            hindi: "इनाम; प्रचुर मात्रा; उपहार",
+            definition: "A generous reward; or a plentiful supply / abundance of something provided naturally.",
+            teacherNote: "Abundant gift / reward.",
+            example: "The farmer was thankful for the <span class='hl'>bounty</span> of crops produced that year.",
+            synonyms: ["Reward", "Abundance", "Plenty"],
+            antonyms: ["Scarcity", "Shortage", "Penalty", "Dearth ✍️", "Paucity ✍️"],
+            hasHw: true,
+            hwClusterTitle: "✍️ 40+ Bounty & Abundance Multi-Slide Universe (Slides 7, 9, 11, 13)",
+            hwClusterCount: "Multi-Slide",
+            hwSections: [
+              {
+                title: "1. Accumulate Phrasal Verbs (Slide 7)",
+                items: [
+                  { word: "Pile up", hindi: "ढेर लगना", eng: "To accumulate rapidly in quantity." },
+                  { word: "Stock up on", hindi: "जमा करके रखना", eng: "To buy/gather for future use." },
+                  { word: "Mount up", hindi: "बढ़ते जाना", eng: "To gradually increase in total." },
+                  { word: "Build up", hindi: "संचित होना", eng: "To develop or accumulate gradually." },
+                  { word: "Heap up", hindi: "अंबार लगाना", eng: "To place into a high pile." },
+                  { word: "Awash with", hindi: "लबालब भरा हुआ", eng: "Full of or overflowing with something." }
+                ]
+              },
+              {
+                title: "2. 16+ Adjectives for Abundance (Slide 9)",
+                items: [
+                  { word: "Ample", hindi: "पर्याप्त / प्रचुर", eng: "More than enough." },
+                  { word: "Copious", hindi: "विपुल / अत्यधिक", eng: "Abundant in quantity." },
+                  { word: "Whopping", hindi: "विशालकाय", eng: "Extremely large in amount." },
+                  { word: "Plenteous", hindi: "समृद्ध / प्रचुर", eng: "Plentiful and fruitful." },
+                  { word: "Profuse / Lavish", hindi: "भव्य / अत्यधिक", eng: "Given in great amounts; rich." },
+                  { word: "Teeming / Brimming", hindi: "खचाखच / लबालब", eng: "Full to the top; overflowing." },
+                  { word: "Humongous / Prolific", hindi: "अति विशाल / उत्पादक", eng: "Huge; producing abundantly." }
+                ]
+              }
+            ],
+            hwIdioms: [
+              { phrase: "A dime a dozen", eng: "Very common, abundant, cheap.", hin: "कौड़ियों के भाव / बेहद आम" },
+              { phrase: "By the score / dozen", eng: "In vast numbers (1 Score = 20).", hin: "बीसियों व दर्जनों की तादाद में" },
+              { phrase: "As plentiful as blackberries", eng: "Extremely abundant everywhere.", hin: "अत्यधिक प्रचुर मात्रा में" },
+              { phrase: "Bursting at the seams", eng: "Completely full to capacity.", hin: "ठसाठस भरा हुआ" }
+            ]
+          },
+          {
+            id: "word-3",
+            index: 3,
+            word: "Irksome",
+            phonetic: "(URK-sum)",
+            pos: "Adjective",
+            hindi: "कष्टप्रद / खीज पैदा करने वाला",
+            definition: "Causing annoyance, tedious irritation, frustration, or inconvenience.",
+            teacherNote: "Red Tapism = Excessive bureaucratic rules.",
+            example: "The <span class='hl'>irksome</span> bureaucratic procedures discouraged many entrepreneurs.",
+            synonyms: ["Vexatious", "Exasperating", "Irritating"],
+            antonyms: ["Agreeable", "Pleasant", "Cordial ✍️", "Amiable ✍️", "Affable ✍️", "Genial ✍️"],
+            hasHw: true,
+            hwClusterTitle: "✍️ 45+ Angry, Hostile & Rage Words & Idioms (Slides 15 & 17)",
+            hwClusterCount: "Slides 15 & 17",
+            hwWords: [
+              { word: "Choleric", hindi: "क्रोधी", eng: "Bad-tempered or easily angered." },
+              { word: "Cantankerous", hindi: "झगड़ालू", eng: "Uncooperative and argumentative." },
+              { word: "Irascible / Irate", hindi: "चिड़चिड़ा / अति क्रुद्ध", eng: "Easily provoked to extreme anger." },
+              { word: "Pugnacious / Bellicose", hindi: "लड़ाकू", eng: "Eager to quarrel, fight, or wage war." },
+              { word: "Surly / Cranky", hindi: "रूखा / चिड़चिड़ा", eng: "Bad-tempered and unfriendly." },
+              { word: "Fractious / Antagonistic", hindi: "उपद्रवी / विरोधी", eng: "Showing active hostility and quarrel." },
+              { word: "Acrimonious", hindi: "कटु / तीखा", eng: "Angry, bitter, and sharp in tone." },
+              { word: "Belligerent", hindi: "युद्धप्रिय / आक्रामक", eng: "Hostile and aggressive." },
+              { word: "Querulous", hindi: "शिकायती", eng: "Whining and complaining in petulance." },
+              { word: "Testy / Peevish", hindi: "झुंझलाया हुआ", eng: "Irritated easily by trivial things." },
+              { word: "Sulky / Sullen", hindi: "रूठा हुआ / उदास", eng: "Morose, resentful in silence." }
+            ],
+            hwIdioms: [
+              { phrase: "Fly off the handle", eng: "To lose temper suddenly and violently.", hin: "अचानक आपा खो बैठना" },
+              { phrase: "Blow a fuse / top", eng: "To explode with sudden, fiery rage.", hin: "गुस्से से बेकाबू हो जाना" },
+              { phrase: "Go ballistic", eng: "To become irrationally enraged.", hin: "आगबबूला हो जाना" },
+              { phrase: "See red", eng: "To become blinded with rage.", hin: "आंखों में खून उतर आना" }
+            ]
+          },
+          {
+            id: "word-4",
+            index: 4,
+            word: "Haemorrhaging",
+            phonetic: "(HEM-uh-rij-ing)",
+            pos: "Verb (Participle)",
+            hindi: "तेजी से नुकसान होना / भारी क्षति",
+            definition: "Losing something valuable (money, clients, assets) rapidly and in massive quantities.",
+            example: "The company is <span class='hl'>haemorrhaging</span> customers because of its poor service.",
+            synonyms: ["Losing", "Draining", "Depleting", "Diminishing ✍️"],
+            antonyms: ["Gaining", "Accumulating", "Conserving"]
+          },
+          {
+            id: "word-5",
+            index: 5,
+            word: "Folly",
+            phonetic: "(FOL-ee)",
+            pos: "Noun",
+            hindi: "मूर्खता / अविवेकपूर्ण कार्य",
+            definition: "A foolish act, idea, or decision resulting directly from lack of good judgment.",
+            teacherNote: "Consequences = Impact.",
+            example: "Ignoring climate change would be a <span class='hl'>folly</span> with severe consequences.",
+            synonyms: ["Imprudence", "Fatuity", "Indiscretion"],
+            antonyms: ["Prudence", "Sagacity", "Judiciousness"],
+            hasHw: true,
+            hwClusterTitle: "✍️ 40+ Foolish Adjectives & Fool Nouns (Slides 19 & 21)",
+            hwClusterCount: "Slides 19 & 21",
+            hwWords: [
+              { word: "Preposterous", hindi: "बेतुका / हास्यास्पद", eng: "Utterly absurd or contrary to reason." },
+              { word: "Fatuous / Vacuous", hindi: "व्यर्थ / शून्य बुद्धि", eng: "Silly, foolish, and empty-headed." },
+              { word: "Asinine", hindi: "अत्यंत मूर्ख", eng: "Extremely stupid or foolish." },
+              { word: "Hare-brained", hindi: "अल्हड़", eng: "Rash and ill-judged." },
+              { word: "Dim-witted / Doltish", hindi: "मंदबुद्धि / जड़मति", eng: "Slow-thinking and dense." },
+              { word: "Nincompoop", hindi: "निरा मूर्ख", eng: "A foolish or silly person." },
+              { word: "Simpleton / Dunce", hindi: "सीधा बुद्धू / मंदमति", eng: "A naive person slow at learning." },
+              { word: "Dunderhead / Airhead", hindi: "गोबर गणेश / खाली दिमाग", eng: "A remarkably empty-headed person." },
+              { word: "Knucklehead / Dope", hindi: "अक्ल का अंधा", eng: "A clumsy, blunder-prone fool." },
+              { word: "Pea-head", hindi: "मटर के दाने जितनी अक्ल", eng: "Person with minute intellect." }
+            ]
+          },
+          {
+            id: "word-6",
+            index: 6,
+            word: "Contagion",
+            phonetic: "(kuhn-TAY-juhn)",
+            pos: "Noun",
+            hindi: "संक्रमण; छूत; प्रसार",
+            definition: "The communication of disease by contact; or the rapid spreading of harmful influence/panic.",
+            teacherNote: "Related Adj: Contagious.",
+            example: "The rapid <span class='hl'>contagion</span> of the virus forced the authorities to take immediate action.",
+            synonyms: ["Infection", "Transmission", "Spread"],
+            antonyms: ["Immunity", "Protection", "Isolation"]
+          },
+          {
+            id: "word-7",
+            index: 7,
+            word: "Glut",
+            phonetic: "(GLUT)",
+            pos: "Noun",
+            hindi: "अधिकता / भरमार / अत्यधिक आपूर्ति",
+            definition: "An excessive supply or abundance of goods in a market causing prices to drop.",
+            teacherNote: "Substantial = Huge.",
+            example: "A <span class='hl'>glut</span> of crude oil in the global market led to a <span class='hl'>substantial</span> price decline.",
+            synonyms: ["Surfeit", "Plethora", "Superabundance"],
+            antonyms: ["Scarcity", "Paucity", "Deficiency"]
+          },
+          {
+            id: "word-8",
+            index: 8,
+            word: "Torrential",
+            phonetic: "(tuh-REN-shuhl)",
+            pos: "Adjective",
+            hindi: "मूसलाधार; अत्यधिक तेज बहाव",
+            definition: "(Of rain or water) Falling rapidly and in massive torrential quantities.",
+            teacherNote: "Adverb: Heavily. / Idiom: Raining cats and dogs = मूसलाधार बारिश होना.",
+            example: "Torrential rain caused severe flooding in several parts of the city.",
+            synonyms: ["Heavy", "Pouring", "Intense"],
+            antonyms: ["Light", "Gentle", "Moderate"]
+          },
+          {
+            id: "word-9",
+            index: 9,
+            word: "Jocund",
+            phonetic: "(JOK-und)",
+            pos: "Adjective",
+            hindi: "प्रसन्नचित्त / हर्षित / आनंदमय",
+            definition: "Cheerful, merry, lighthearted, and full of high-spirited happiness.",
+            example: "The <span class='hl'>jocund</span> atmosphere at the festival encouraged people to interact freely.",
+            synonyms: ["Mirthful", "Jovial", "Ebullient", "Ecstatic ✍️", "Euphoric ✍️", "Elated ✍️"],
+            antonyms: ["Morose", "Sullen", "Melancholic", "Lachrymal ✍️"]
+          },
+          {
+            id: "word-10",
+            index: 10,
+            word: "Chug",
+            phonetic: "(CHUG)",
+            pos: "Verb",
+            hindi: "घरघराहट के साथ चलना / जल्दी पीना",
+            definition: "1. Motion: Move with steady puffing sound. 2. Action: Drink rapidly in continuous gulps.",
+            example: "The old locomotive continued to <span class='hl'>chug</span> steadily through the countryside.",
+            synonyms: ["Clatter", "Rumble", "Guzzle (गटागट पीना)"],
+            antonyms: ["Sip (घूंट पीना)", "Glide", "Halt"]
+          }
+        ],
+
+        // Stories
+        stories: [
+          {
+            id: "story-1",
+            title: "Short Story 1: Slow Steps, Strong Spirit",
+            subtitle: "Vocabulary in Action (Kiko the Turtle)",
+            bodyHtml: `Kiko was a small turtle who lived near a quiet riverbank and dreamed of reaching the distant hills beyond the forest. Many animals laughed at his slow pace and considered his dream a 
+            <button class="story-word-btn" onclick="openWordModal('Folly', 'Noun', 'मूर्खता / अविवेकपूर्ण कार्य', 'A foolish act or decision resulting from lack of good judgment.')">folly <span class="story-tag-hw">✍️ मूर्खता</span></button>, 
+            but Kiko believed that even a 
+            <button class="story-word-btn" onclick="openWordModal('Modicum', 'Noun', 'अल्प मात्रा / थोड़ा सा', 'A very small quantity of something valuable or desirable.')">modicum <span class="story-tag-hw">✍️ अल्प मात्रा</span></button> 
+            of courage could grow into something powerful. His 
+            <button class="story-word-btn" onclick="openWordModal('Premise', 'Noun', 'आधार / पूर्वधारणा', 'A base proposition or logic upon which an argument is constructed.')">premise <span class="story-tag-hw">✍️ आधार / तर्क</span></button> 
+            was simple: progress did not have to be fast to be meaningful.
+            <br><br>
+            One morning, he began his journey, but he was soon 
+            <button class="story-word-btn" onclick="openWordModal('Waylaid', 'Verb', 'रास्ते में रोकना / बाधित करना', 'Delayed or stopped unexpectedly by an obstacle.')">waylaid <span class="story-tag-hw">✍️ मार्ग में रुका</span></button> 
+            by heavy rain, fallen branches, and muddy paths. The delays were 
+            <button class="story-word-btn" onclick="openWordModal('Irksome', 'Adjective', 'कष्टप्रद / परेशान करने वाला', 'Causing tedious annoyance or frustration.')">irksome <span class="story-tag-hw">✍️ कष्टप्रद</span></button>, 
+            yet Kiko refused to turn back. Along the way, he came across two animals arguing over a hidden food store, and the wise owl was asked to 
+            <button class="story-word-btn" onclick="openWordModal('Adjudicate', 'Verb', 'निर्णय करना / फैसला सुनाना', 'To make a formal judgment or decision on a disputed matter.')">adjudicate <span class="story-tag-hw">✍️ न्याय करना</span></button> 
+            the dispute according to the forest’s old 
+            <button class="story-word-btn" onclick="openWordModal('Jurisprudence', 'Noun', 'विधि-शास्त्र / कानून के सिद्धांत', 'The theory, philosophy, or legal science of law.')">jurisprudence <span class="story-tag-hw">✍️ विधि-शास्त्र</span></button>. 
+            Watching them taught Kiko that patience, fairness, and clear thinking were stronger than anger.
+            <br><br>
+            When his path became dangerous, he looked for another 
+            <button class="story-word-btn" onclick="openWordModal('Recourse', 'Noun', 'उपाय / दूसरा सहारा', 'A source of help in a difficult situation.')">recourse <span class="story-tag-hw">✍️ दूसरा उपाय</span></button> 
+            instead of surrendering and slowly found a safer route around the rocks. After days of effort, he finally reached a valley filled with fresh grass, berries, and clean water—a true 
+            <button class="story-word-btn" onclick="openWordModal('Bounty', 'Noun', 'प्रचुर उपहार / इनाम', 'A generous reward or plentiful abundance.')">bounty <span class="story-tag-hw">✍️ प्रचुर उपहार</span></button> 
+            after his difficult journey. Yet Kiko noticed that some animals had gathered a 
+            <button class="story-word-btn" onclick="openWordModal('Glut', 'Noun', 'अत्यधिक आपूर्ति / भरमार', 'An excessive supply causing waste.')">glut <span class="story-tag-hw">✍️ भरमार</span></button> 
+            of food and wasted much of it, reminding him that having too much without wisdom could be as harmful as having too little. Standing at the foot of the hills, Kiko understood that his greatest achievement was not reaching the destination but becoming stronger with every slow step.`,
+            moral: "Success is not always about moving fast. <strong>Patience, wisdom</strong>, and <strong>steady effort</strong> can take you farther than speed alone."
+          },
+          {
+            id: "story-2",
+            title: "Short Story 2: The Dream That Had to Measure Up",
+            subtitle: "Story Integration (Rishabh's Journey)",
+            bodyHtml: `Rishabh had always dreamed of becoming a respected writer, but he lacked the confidence to publish under his real name, so he began using a 
+            <button class="story-word-btn" onclick="openWordModal('Pseudonym', 'Noun', 'उपनाम / छद्म नाम', 'A fictitious pen name used by an author.')">pseudonym <span class="story-tag-hw">छद्म नाम</span></button>. 
+            At first, he could hardly 
+            <button class="story-word-btn" onclick="openWordModal('Make out', 'Phrasal Verb', 'मुश्किल से समझना', 'To manage to decipher or understand with difficulty.')">make out <span class="story-tag-hw">समझना</span></button> 
+            whether people genuinely liked his work or were simply being polite, and he often wondered what to 
+            <button class="story-word-btn" onclick="openWordModal('Make of', 'Phrasal Verb', 'राय बनाना', 'To form an opinion regarding something.')">make of <span class="story-tag-hw">राय बनाना</span></button> 
+            the mixed reactions he received. His family expected him to 
+            <button class="story-word-btn" onclick="openWordModal('Measure up', 'Phrasal Verb', 'खरा उतरना', 'To fulfill required expectations.')">measure up <span class="story-tag-hw">खरा उतरना</span></button> 
+            to a conventional idea of success, and the pressure sometimes felt so intense that his confidence seemed to 
+            <button class="story-word-btn" onclick="openWordModal('Max out', 'Phrasal Verb', 'अधिकतम सीमा पर पहुंचना', 'To reach the ultimate exhaustion limit.')">max out <span class="story-tag-hw">सीमा पर पहुंचना</span></button> 
+            before he had even begun.
+            <br><br>
+            One day, while researching for a novel, he met a retired 
+            <button class="story-word-btn" onclick="openWordModal('Lexicographer', 'Noun', 'शब्दकोश संकलनकर्ता', 'A person who writes or compiles dictionaries.')">lexicographer <span class="story-tag-hw">शब्दकोश लेखक</span></button> 
+            who told him that words had power only when the person using them had the courage to stand behind them. The advice forced Rishabh to 
+            <button class="story-word-btn" onclick="openWordModal('Take a step back', 'Idiom', 'पुनर्विचार के लिए रुकना', 'To pause and evaluate objectively.')">take a step back <span class="story-tag-hw">पुनर्विचार करना</span></button> 
+            and examine his life. He realised that hiding forever behind a false name would make him no better than a 
+            <button class="story-word-btn" onclick="openWordModal('Hypocrite', 'Noun', 'पाखंडी / ढोंगी', 'A person who pretends to hold moral virtues they do not have.')">hypocrite <span class="story-tag-hw">पाखंडी</span></button> 
+            who preached courage but practised fear.
+            <br><br>
+            From that day, he decided to 
+            <button class="story-word-btn" onclick="openWordModal('Walk the walk', 'Idiom', 'कथनी को करनी में बदलना', 'To back up words with tangible action.')">walk the walk <span class="story-tag-hw">करके दिखाना</span></button>. 
+            He submitted his next manuscript under his real name, and as he waited for the publisher’s response, he began to 
+            <button class="story-word-btn" onclick="openWordModal('Have butterflies in stomach', 'Idiom', 'घबराहट / उत्सुकता होना', 'To feel nervous and fluttery excited.')">have butterflies in his stomach <span class="story-tag-hw">घबराहट होना</span></button>. 
+            The rejection that followed hurt deeply, but instead of giving up, he worked harder, sharpened every sentence, and protected his dream as carefully as a warrior protects a sword inside its 
+            <button class="story-word-btn" onclick="openWordModal('Sheath', 'Noun', 'म्यान (तलवार का खोल)', 'A protective cover for a blade or sword.')">sheath <span class="story-tag-hw">म्यान</span></button>. 
+            Months later, his revised novel was finally accepted, and when he saw his real name printed on the cover, he was 
+            <button class="story-word-btn" onclick="openWordModal('Over the moon', 'Idiom', 'सातवें आसमान पर होना', 'Extremely overjoyed and ecstatic.')">over the moon <span class="story-tag-hw">अत्यधिक प्रसन्न</span></button>. 
+            Rishabh understood that his dream had never required him to become someone else; it had only required him to become brave enough to be himself.`,
+            moral: "True success begins when you stop hiding from your fears and start standing behind your own efforts. Dreams measure up when courage and action move together."
+          }
+        ],
+
+        // Vault: OWS, Phrasal, Idioms
+        owsList: [
+          { term: "Hypocrite", hindi: "पाखंडी / ढोंगी", eng: "A person who pretends to have virtues, moral beliefs, or principles that they do not actually possess.", example: "He is a hypocrite because he tells others to be honest but lies himself." },
+          { term: "Lexicographer", hindi: "शब्दकोश संकलनकर्ता", eng: "A person who writes, edits, or compiles dictionaries.", example: "The lexicographer carefully selected new words for the dictionary." },
+          { term: "Mint", hindi: "टकसाल (सिक्के बनाने का स्थान)", eng: "A primary manufacturing facility where coins and official currency are produced.", example: "The government built a new mint to produce coins." },
+          { term: "Sacrilege", hindi: "पवित्र वस्तु का अपमान", eng: "Violation or disrespectful treatment of something considered sacred or holy.", example: "Entering the temple with shoes was considered sacrilege." },
+          { term: "Pseudonym", hindi: "उपनाम / छद्म नाम", eng: "A fictitious name used by an author or creator instead of their real name (Pen name).", example: "George Orwell was the pseudonym used by Eric Arthur Blair." },
+          { term: "Sheath", hindi: "म्यान (तलवार का खोल)", eng: "A protective close-fitting cover for the blade of a sword, knife, or dagger.", example: "The warrior returned his sword safely into its leather sheath." },
+          { term: "Cartographer ✍️", hindi: "मानचित्रकार", eng: "A person who draws, produces, or compiles maps and charts.", example: "Teacher's Note: Carto (Map) + Grapher (Writer/Drawer). Highly frequent in SSC & Banking!" }
+        ],
+
+        phrasalList: [
+          { term: "Max out", hindi: "अधिकतम सीमा तक पहुंचना", eng: "To reach or utilize the absolute maximum limit of something (credit, stamina, capacity).", example: "I maxed out my credit card while shopping online." },
+          { term: "Measure up", hindi: "अपेक्षित स्तर पर खरा उतरना", eng: "To be good enough or fulfill the required criteria/expectations.", example: "He worked hard to measure up to his parents’ expectations." },
+          { term: "Meet with", hindi: "सामना होना / अनुभव करना", eng: "To experience, encounter, or suffer something (often opposition, accident, approval).", example: "His proposal met with strong opposition from the committee." },
+          { term: "Mess about", hindi: "समय बर्बाद करना / लापरवाही", eng: "To waste time, fool around, or behave carelessly instead of working.", example: "Stop messing about and finish your homework." },
+          { term: "Make out", hindi: "मुश्किल से समझना / देखना", eng: "To manage to understand, hear, decipher, or see something with difficulty.", example: "In the thick fog, I could barely make out the headlights of oncoming cars." },
+          { term: "Make of", hindi: "राय बनाना / समझना", eng: "To understand or form an opinion/judgment regarding a person or event.", example: "What do you make of his sudden decision to resign?" }
+        ],
+
+        idiomsList: [
+          { phrase: "Sweep someone off their feet", hindi: "पूरी तरह मोहित करना", eng: "To impress or charm someone so deeply and quickly that they fall passionately in love." },
+          { phrase: "A perfect match", hindi: "एकदम सही जोड़ी", eng: "An ideal, mutually compatible partner or combination." },
+          { phrase: "To be the one", hindi: "सच्चा जीवनसाथी होना", eng: "The specific person someone is destined to spend their life with; true soulmate." },
+          { phrase: "Have butterflies in stomach", hindi: "घबराहट / उत्सुकता होना", eng: "To experience a nervous, fluttery, excited feeling before an event or around someone you like." },
+          { phrase: "Be over the moon", hindi: "सातवें आसमान पर होना", eng: "To be extremely delighted, overjoyed, or ecstatically happy (Synonym: Walking on air ✍️)." },
+          { phrase: "Walk the walk", hindi: "कथनी को करनी में बदलना", eng: "To back up one's boastful words with tangible action; practice what you preach." },
+          { phrase: "Take a step back", hindi: "पुनर्विचार के लिए रुकना", eng: "To temporarily withdraw from a situation to evaluate it objectively before acting." }
+        ],
+
+        // Editorial & RC
+        editorialArticle: {
+          headline: "Drawn to defeat: On India’s chances in the ICC World Test Championship",
+          paragraphs: [
+            `This was a <span class="annotated-editorial-word" onclick="openWordModal('Triumph', 'Noun', 'विजय / सफलता', 'A great victory or achievement.')">triumph <span class="story-tag-hw">✍️ विजय</span></span> that ironically suffered the after-effects of a loss. India’s 1-0 series victory in the two-Test outing recently in Sri Lanka, in normal circumstances, would have been seen as a positive. However, in the race for key points in the <span class="annotated-editorial-word" onclick="openWordModal('ICC WTC Cycle', 'Term', 'अंक तालिका दौड़', 'World Test Championship qualifying system.')">ICC World Test Championship (WTC) cycle <span class="story-tag-hw">✍️ अंक तालिका दौड़</span></span>, the ideal India-centric result would have been a <span class="annotated-editorial-word" onclick="openWordModal('Clean Sweep', 'Term', 'पूर्ण विजय (2-0)', 'Winning every single match in a series.')">clean sweep at 2-0 <span class="story-tag-hw">✍️ पूर्ण विजय</span></span>. But with Dhananjaya de Silva’s men <span class="annotated-editorial-word" onclick="openWordModal('Thwarting', 'Verb', 'नाकाम करना / विफल करना', 'Preventing someone from accomplishing their plan.')">thwarting <span class="story-tag-hw">✍️ नाकाम करना</span></span> India’s bid for a win in the second Test at Colombo’s Sinhalese Sports Club Ground, and forcing a draw, the visitors continue to occupy the fifth slot in the WTC rankings. It is a position one below Bangladesh after the eastern neighbour secured a 1-1 draw against Australia in the series Down Under. If a WTC final berth has to be secured then India has to do extremely well away against New Zealand and at home against Australia, and then hope that the various <span class="annotated-editorial-word" onclick="openWordModal('Permutations', 'Noun', 'समीकरण / संभावनाएं', 'Different combinations or possibilities in ranking points.')">permutations cropping up <span class="story-tag-hw">✍️ समीकरण</span></span> will be favourable.`,
+            `Shubman Gill’s men find themselves in this <span class="annotated-editorial-word" onclick="openWordModal('Piquant', 'Adjective', 'पेचीदा / तीखा / उत्तेजक', 'Engagingly provocative, tricky, or stimulating.')">piquant <span class="story-tag-hw">✍️ पेचीदा</span></span> situation due to their <span class="annotated-editorial-word" onclick="openWordModal('Vulnerability', 'Noun', 'सुभेद्यता / कमजोरी', 'Susceptibility to being attacked or wounded.')">vulnerability <span class="story-tag-hw">✍️ कमजोरी</span></span> at home, having lost a Test series to South Africa last year. The transition <span class="annotated-editorial-word" onclick="openWordModal('Angst', 'Noun', 'गहरी चिंता / बेचैनी', 'A feeling of deep anxiety, dread, or insecurity.')">angst <span class="story-tag-hw">✍️ गहरी चिंता</span></span> within the Indian unit is yet to <span class="annotated-editorial-word" onclick="openWordModal('Abate', 'Verb', 'कम होना / शांत होना', 'To become less intense or severe.')">abate <span class="story-tag-hw">✍️ कम होना</span></span> following the exit of R. Ashwin, Virat Kohli and Rohit Sharma. Slowly, new heroes are emerging and the results could improve. Stepping into the <span class="annotated-editorial-word" onclick="openWordModal('Emerald Isle', 'Noun', 'मरकत द्वीप (श्रीलंका)', 'Poetic name for Sri Lanka.')">Emerald Isle <span class="story-tag-hw">✍️ श्रीलंका</span></span> and <span class="annotated-editorial-word" onclick="openWordModal('Hamstrung', 'Adjective', 'लाचार / बाधित', 'Severely handicapped or restricted in action.')">hamstrung <span class="story-tag-hw">✍️ लाचार</span></span> by the injured Jasprit Bumrah’s absence, India did its homework. A warm-up fixture was won, while some of its players had earlier turned out for India A against Sri Lanka A and were ready. When the series commenced with the first Test at picturesque Galle, India led from the front and won by 165 runs to secure a 1-0 lead. Devdutt Padikkal’s 167 and 44 led the run charts and most importantly it also meant that the critical number three spot in the batting order had found an <span class="annotated-editorial-word" onclick="openWordModal('Apt', 'Adjective', 'सटीक / उपयुक्त', 'Appropriate or suitable in the circumstances.')">apt <span class="story-tag-hw">✍️ सटीक</span></span> occupant for now.`,
+            `This is the same position that in the past had featured <span class="annotated-editorial-word" onclick="openWordModal('Pedigreed', 'Adjective', 'प्रतिष्ठित / श्रेष्ठ कुल का', 'Having an illustrious history or distinguished background.')">pedigreed <span class="story-tag-hw">✍️ प्रतिष्ठित</span></span> men such as Dilip Vengsarkar, Rahul Dravid and Cheteshwar Pujara. Left-arm spinner Manav Suthar too did well and his classical mode is a <span class="annotated-editorial-word" onclick="openWordModal('Throwback', 'Noun', 'पुरातन शैली की याद', 'A person or thing reminiscent of an earlier era.')">throwback <span class="story-tag-hw">✍️ पुरानी याद</span></span> to a gentle past. Sri Lanka’s brief resistance <span class="annotated-editorial-word" onclick="openWordModal('Hinged on', 'Phrasal Verb', 'पूरी तरह निर्भर होना', 'Depended entirely upon a central factor.')">hinged on <span class="story-tag-hw">✍️ निर्भर था</span></span> Sonal Dinusha, who registered a ton. Soon he would become an <span class="annotated-editorial-word" onclick="openWordModal('Immovable', 'Adjective', 'अडिग / अविचल', 'Steadfast, unyielding, impossible to dismiss.')">immovable <span class="story-tag-hw">✍️ अडिग</span></span> personality at the batting crease and India learnt it the hard way at Colombo. His twin hundreds helped Sri Lanka erase the <span class="annotated-editorial-word" onclick="openWordModal('Ignominy', 'Noun', 'सार्वजनिक अपमान / कलंक', 'Public shame, disgrace, or dishonorable defeat.')">ignominy <span class="story-tag-hw">✍️ अपमान</span></span> of suffering a follow-on and also survive a tense final day to <span class="annotated-editorial-word" onclick="openWordModal('Wrest', 'Verb', 'कड़ी मशक्कत से छीनना', 'To forcibly extract or snatch with great effort.')">wrest <span class="story-tag-hw">✍️ छीनना</span></span> a draw. The conclusion felt like a victory for the host and India is now placed in a must-win corner in its future Tests.`
+          ],
+          vocab15: [
+            { num: 1, word: "Triumph", hindi: "विजय / सफलता", eng: "A great victory or achievement." },
+            { num: 2, word: "Thwart", hindi: "नाकाम करना", eng: "To prevent someone from accomplishing their plan." },
+            { num: 3, word: "Permutations", hindi: "समीकरण / क्रमचय", eng: "Different combinations or possibilities in ranking points." },
+            { num: 4, word: "Piquant", hindi: "पेचीदा / तीखा", eng: "Engagingly provocative, tricky, or stimulating." },
+            { num: 5, word: "Vulnerability", hindi: "सुभेद्यता / कमजोरी", eng: "Susceptibility to being attacked or wounded." },
+            { num: 6, word: "Angst", hindi: "गहरी चिंता / बेचैनी", eng: "A feeling of deep anxiety, dread, or insecurity." },
+            { num: 7, word: "Abate", hindi: "कम होना / शांत होना", eng: "To become less intense, widespread, or severe." },
+            { num: 8, word: "Hamstrung", hindi: "लाचार / बाधित", eng: "Severely handicapped, crippled, or restricted in action." },
+            { num: 9, word: "Apt", hindi: "सटीक / उपयुक्त", eng: "Appropriate or suitable in the circumstances." },
+            { num: 10, word: "Pedigreed", hindi: "प्रतिष्ठित / श्रेष्ठ कुल", eng: "Having an illustrious history or distinguished background." },
+            { num: 11, word: "Throwback", hindi: "पुरातन शैली की याद", eng: "A person or thing reminiscent of an earlier era." },
+            { num: 12, word: "Hinged on", hindi: "पूरी तरह निर्भर", eng: "Depended entirely upon a central factor or person." },
+            { num: 13, word: "Immovable", hindi: "अडिग / अविचल", eng: "Steadfast, unyielding, and impossible to dismiss." },
+            { num: 14, word: "Ignominy", hindi: "सार्वजनिक अपमान", eng: "Public shame, disgrace, or dishonorable defeat." },
+            { num: 15, word: "Wrest", hindi: "छीनना / खींचना", eng: "To forcibly pull, snatch, or extract with great effort." }
+          ],
+          rcQuestions: [
+            {
+              id: "rc-1",
+              question: "Why does India's 1-0 series victory over Sri Lanka acquire an ironic dimension according to the passage?",
+              options: [
+                { text: "A. India won the first Test by a substantial margin but failed to secure the services of Jasprit Bumrah for the decisive second Test.", isCorrect: false },
+                { text: "B. India won the opening Test at Galle but subsequently surrendered its fifth position in the WTC rankings to Bangladesh.", isCorrect: false },
+                { text: "C. India defeated Sri Lanka despite its inability to identify a suitable replacement for the critical number-three batting position.", isCorrect: false },
+                { text: "D. India secured a series victory, but the drawn second Test prevented it from gaining the maximum WTC advantage that a 2-0 clean sweep would have provided. ✅", isCorrect: true },
+                { text: "E. None of the above", isCorrect: false }
+              ],
+              explanation: "Under normal conditions, winning a series 1-0 is positive, but in the context of the World Test Championship point table, India needed a 2-0 clean sweep. Drawing the match cost crucial points, leaving India in the 5th spot below Bangladesh. Hence, the victory felt like a setback."
+            },
+            {
+              id: "rc-2",
+              question: "Which of the following best explains India's precarious position regarding qualification for the WTC final?",
+              options: [
+                { text: "A. India must win its remaining home series against Australia while Bangladesh has to lose its series against Australia. ❌", isCorrect: false },
+                { text: "B. India needs to defeat New Zealand and Australia exclusively by margins sufficient to compensate for its earlier defeat against South Africa. ❌", isCorrect: false },
+                { text: "C. India has to perform extremely well in New Zealand and against Australia at home, while also depending on favourable outcomes in the various permutations affecting qualification. ✅", isCorrect: true },
+                { text: "D. India must secure a clean sweep against New Zealand and hope that Sri Lanka prevents Bangladesh from improving its WTC position. ❌", isCorrect: false },
+                { text: "E. None of the above", isCorrect: false }
+              ],
+              explanation: "Paragraph 1 explicitly states: 'If a WTC final berth has to be secured then India has to do extremely well away against New Zealand and at home against Australia, and then hope that the various permutations cropping up will be favourable.'"
+            }
+          ]
+        },
+
+        // Grammar Error Spotting & Golden Rule
+        grammarData: {
+          errorQuestions: [
+            {
+              qNum: 3,
+              status: "No Error (E)",
+              parts: [
+                { part: "(A)", text: "The news of the", isError: false },
+                { part: "(B)", text: "sudden resignation of", isError: false },
+                { part: "(C)", text: "the CEO came", isError: false },
+                { part: "(D)", text: "as a bolt from the blue. ✅", isError: false, isCorrectTag: true },
+                { part: "(E)", text: "No error", isError: false }
+              ],
+              idiomNote: "A bolt from the blue = ✍️ आकस्मिक वज्रपात / अप्रत्याशित घटना (An event that happens suddenly without warning).",
+              explanation: "The idiom is completely correct and error-free as 'a bolt from the blue'."
+            },
+            {
+              qNum: 4,
+              status: "Error in Part (D)",
+              parts: [
+                { part: "(A)", text: "If you want to", isError: false },
+                { part: "(B)", text: "succeed in the competitive", isError: false },
+                { part: "(C)", text: "exams, you must", isError: false },
+                { part: "(D)", text: "take the bull by its horns. ❌ [Replace 'its' with 'the']", isError: true },
+                { part: "(E)", text: "No error", isError: false }
+              ],
+              idiomNote: "Take the bull by the horns = ✍️ कठिन परिस्थिति का डटकर मुकाबला करना.",
+              explanation: "Standard English idioms have fixed wording that cannot be altered. 'by its horns' is incorrect; the authentic phrase is 'by the horns'."
+            },
+            {
+              qNum: 5,
+              status: "Error in Part (D)",
+              parts: [
+                { part: "(A)", text: "Despite having", isError: false },
+                { part: "(B)", text: "a lot of work,", isError: false },
+                { part: "(C)", text: "he decided to call", isError: false },
+                { part: "(D)", text: "it as a day and go home. ❌ [Remove 'as']", isError: true },
+                { part: "(E)", text: "No error", isError: false }
+              ],
+              idiomNote: "Call it a day = ✍️ आज का काम समाप्त करना.",
+              explanation: "The word 'as' is completely superfluous and grammatically redundant. The fixed idiom is 'call it a day'."
+            }
+          ],
+          goldenRule: {
+            title: "Golden Grammar Rule: 'Each of' Subject-Verb & Pronoun Agreement",
+            ruleText: "<em>'Each of + Plural Noun / Pronoun'</em> is distributive and always takes a <strong>Singular Verb</strong> and a <strong>Singular Pronoun</strong>.",
+            incorrectExample: "Each of the boys have done their homework.",
+            correctExample: "Each of the boys has done his homework without any help."
+          }
+        },
+
+        // Practice Quiz Arena
+        quizData: {
+          wordBank: ["Jurisprudence", "Modicum", "Recourse", "Premise", "Deplete", "Waylaid", "Bounty", "Irksome", "Folly", "Glut"],
+          questions: [
+            { qNum: 1, sentencePre: "The repeated delays made the entire approval process extremely", sentencePost: "for the applicants.", answer: "Irksome", hindi: "कष्टप्रद" },
+            { qNum: 2, sentencePre: "The argument was based on the false", sentencePost: "that higher spending always leads to better results.", answer: "Premise", hindi: "आधार / तर्क" },
+            { qNum: 3, sentencePre: "Excessive use of groundwater can quickly", sentencePost: "the natural reserves of a region.", answer: "Deplete", hindi: "समाप्त करना" },
+            { qNum: 4, sentencePre: "After exhausting all internal options, the employees had no other", sentencePost: "but to approach the higher authority.", answer: "Recourse", hindi: "उपाय / सहारा" },
+            { qNum: 5, sentencePre: "The farmers celebrated the unexpected", sentencePost: "of crops after a season of favourable rainfall.", answer: "Bounty", hindi: "प्रचुर उपहार" },
+            { qNum: 6, sentencePre: "The lawyer’s deep understanding of constitutional", sentencePost: "helped him interpret the complex legal issue.", answer: "Jurisprudence", hindi: "विधि-शास्त्र" },
+            { qNum: 7, sentencePre: "The travellers were", sentencePost: "by heavy rainfall and could not reach their destination on time.", answer: "Waylaid", hindi: "बाधित होना" },
+            { qNum: 8, sentencePre: "Even a small", sentencePost: "of patience can prevent an argument from becoming unnecessarily serious.", answer: "Modicum", hindi: "अल्प मात्रा" },
+            { qNum: 9, sentencePre: "The sudden", sentencePost: "of inexpensive products in the market forced several sellers to reduce their prices.", answer: "Glut", hindi: "भरमार" },
+            { qNum: 10, sentencePre: "Ignoring repeated warnings about the financial risks proved to be a costly", sentencePost: ".", answer: "Folly", hindi: "मूर्खता" }
+          ]
+        }
+      }
+    };
+
+    /* ==========================================================================
+       APP ENGINE STATE & LOCAL STORAGE
+       ========================================================================== */
+    let currentSelectedDate = "2026-08-31";
+    let activeQuizInput = null;
+    let savedBookmarks = JSON.parse(localStorage.getItem('editorial_bookmarks') || '[]');
+    let completedDates = JSON.parse(localStorage.getItem('editorial_completed_dates') || '[]');
+    let streakCount = parseInt(localStorage.getItem('editorial_streak') || '1', 10);
+    let currentThemeIndex = 0;
+    const themes = ['dark', 'light', 'sepia', 'oled'];
+
+    // Initialize Application
+    document.addEventListener('DOMContentLoaded', () => {
+      renderDateCarousel();
+      loadDateEdition(currentSelectedDate);
+      updateSavedCount();
+      renderBookmarks();
+      document.getElementById('streakCount').innerText = streakCount;
+    });
+
+    // Render Date Carousel
+    function renderDateCarousel() {
+      const track = document.getElementById('dateScrollTrack');
+      const dates = Object.keys(DAILY_DATABASE).sort().reverse();
+
+      track.innerHTML = dates.map(dateKey => {
+        const item = DAILY_DATABASE[dateKey];
+        const isSelected = dateKey === currentSelectedDate;
+        const isDone = completedDates.includes(dateKey);
+
+        return `
+          <button class="date-card-btn ${isSelected ? 'active' : ''}" onclick="loadDateEdition('${dateKey}')">
+            <span class="date-day-name">${item.dayName}</span>
+            <span class="date-num">${item.displayDate.split(' ')[0]} ${item.displayDate.split(' ')[1].slice(0,3)}</span>
+            <span class="date-status-tag">
+              ${isDone ? '<i class="fa-solid fa-circle-check" style="color:var(--success);"></i> Done' : '<i class="fa-solid fa-book-open"></i> Live'}
+            </span>
+          </button>
+        `;
+      }).join('');
+    }
+
+    // Load a Date Edition
+    function loadDateEdition(dateKey) {
+      if (!DAILY_DATABASE[dateKey]) {
+        showToast('Selected edition not found in registry', false);
+        return;
+      }
+
+      currentSelectedDate = dateKey;
+      const edition = DAILY_DATABASE[dateKey];
+
+      // Update Carousel Active State
+      renderDateCarousel();
+
+      // Update Hero Header
+      document.getElementById('heroDateDisplay').innerText = edition.displayDate;
+      document.getElementById('heroEditionTitle').innerText = edition.editionTitle;
+      document.getElementById('heroEditionSubtitle').innerText = edition.editionSubtitle;
+
+      // Update Exam Badges
+      document.getElementById('heroExamBadges').innerHTML = edition.exams.map(e => `
+        <span class="exam-chip" style="font-size:0.7rem; padding:2px 8px;">${e}</span>
+      `).join('');
+
+      // Update Completion Button
+      const btnComplete = document.getElementById('btnMarkComplete');
+      if (completedDates.includes(dateKey)) {
+        btnComplete.className = 'btn-complete-day completed';
+        btnComplete.innerHTML = '<i class="fa-solid fa-circle-check"></i> Completed';
+      } else {
+        btnComplete.className = 'btn-complete-day';
+        btnComplete.innerHTML = '<i class="fa-regular fa-circle-check"></i> Mark as Completed';
+      }
+
+      // Render All Dynamic Modules
+      renderVocabModule(edition.vocabList);
+      renderStoriesModule(edition.stories);
+      renderDeckModule(edition.owsList, edition.phrasalList, edition.idiomsList);
+      renderEditorialModule(edition.editorialArticle);
+      renderGrammarModule(edition.grammarData);
+      renderQuizModule(edition.quizData);
+
+      syncBookmarkButtons();
+      showToast(`Loaded notes for ${edition.displayDate}`);
+    }
+
+    // Date Navigation Buttons (Prev / Next)
+    function navigateDate(direction) {
+      const dates = Object.keys(DAILY_DATABASE).sort();
+      const currentIndex = dates.indexOf(currentSelectedDate);
+      const newIndex = currentIndex + direction;
+
+      if (newIndex >= 0 && newIndex < dates.length) {
+        loadDateEdition(dates[newIndex]);
+      } else {
+        showToast(direction > 0 ? 'You are on the latest edition' : 'No earlier editions found');
+      }
+    }
+
+    // Toggle Date Completion & Streak
+    function toggleDateCompletion() {
+      const idx = completedDates.indexOf(currentSelectedDate);
+      if (idx >= 0) {
+        completedDates.splice(idx, 1);
+        showToast('Marked edition as uncompleted');
+      } else {
+        completedDates.push(currentSelectedDate);
+        streakCount++;
+        localStorage.setItem('editorial_streak', streakCount);
+        document.getElementById('streakCount').innerText = streakCount;
+        showToast('🎉 Congratulations on completing today’s notes!');
+      }
+
+      localStorage.setItem('editorial_completed_dates', JSON.stringify(completedDates));
+      loadDateEdition(currentSelectedDate);
+    }
+
+    /* ==========================================================================
+       MODULE RENDERERS
+       ========================================================================== */
+
+    // 1. Vocab Module Renderer
+    function renderVocabModule(vocabList) {
+      const container = document.getElementById('vocabContentContainer');
+      container.innerHTML = vocabList.map(item => `
+        <section class="word-card" id="${item.id}" data-pos="${item.pos.toLowerCase().includes('verb') ? 'verb' : item.pos.toLowerCase().includes('noun') ? 'noun' : 'adj'}" data-hw="${item.hasHw ? 'true' : 'false'}">
+          <div class="word-header-bar">
+            <div class="word-main-row">
+              <div class="word-title-wrap">
+                <div class="word-index-badge">${item.index}</div>
+                <h2 class="word-heading">${item.word}</h2>
+                <span class="word-phonetic">${item.phonetic}</span>
+              </div>
+              <div class="word-tool-actions">
+                <button class="tool-btn" onclick="speakText('${item.word}')" title="Pronounce"><i class="fa-solid fa-volume-high"></i></button>
+                <button class="tool-btn" onclick="copyToClipboard('${item.word}', '${item.definition.replace(/'/g, "\\'")}')" title="Copy"><i class="fa-regular fa-copy"></i></button>
+                <button class="tool-btn bookmark-btn" data-word="${item.word}" onclick="toggleBookmark('${item.word}', '${item.pos}', '${item.hindi}', '${item.definition.replace(/'/g, "\\'")}')" title="Star for Revision"><i class="fa-regular fa-star"></i></button>
+              </div>
+            </div>
+            <div class="word-meta-row">
+              <span class="pos-tag"><i class="fa-solid fa-bolt"></i> ${item.pos}</span>
+              <div class="hindi-pill"><i class="fa-solid fa-language"></i> ${item.hindi}</div>
+            </div>
+          </div>
+
+          <div class="word-grid-2col">
+            <div class="info-pane">
+              <div class="pane-header"><i class="fa-solid fa-circle-info"></i> English Definition</div>
+              <p class="pane-text">${item.definition}</p>
+              ${item.teacherNote ? `<div class="teacher-note-tag"><i class="fa-solid fa-pencil"></i> ${item.teacherNote}</div>` : ''}
+            </div>
+            <div class="info-pane">
+              <div class="pane-header"><i class="fa-solid fa-quote-left"></i> Example Sentence</div>
+              <div class="example-quote-box">${item.example}</div>
+              ${item.exampleNote ? `<div class="teacher-note-tag">${item.exampleNote}</div>` : ''}
+            </div>
+          </div>
+
+          <div class="syn-ant-container">
+            <div class="syn-box">
+              <div class="pane-header" style="color:var(--success);"><i class="fa-solid fa-check-circle"></i> Synonyms</div>
+              <div class="tag-flow">
+                ${item.synonyms.map(s => `<span class="syn-badge">${s}</span>`).join('')}
+              </div>
+            </div>
+            <div class="ant-box">
+              <div class="pane-header" style="color:var(--danger);"><i class="fa-solid fa-circle-xmark"></i> Antonyms</div>
+              <div class="tag-flow">
+                ${item.antonyms.map(a => `<span class="ant-badge ${a.includes('✍️') ? 'hw-badge-style' : ''}">${a}</span>`).join('')}
+              </div>
+            </div>
+          </div>
+
+          ${item.hasHw ? `
+            <div class="hw-cluster-card">
+              <button class="hw-accordion-btn" onclick="toggleHwAccordion(this)">
+                <div class="hw-cluster-title"><i class="fa-solid fa-pen-nib"></i> ${item.hwClusterTitle}</div>
+                <div style="display:flex; align-items:center; gap:8px;">
+                  <span class="hw-count-badge">${item.hwClusterCount}</span>
+                  <i class="fa-solid fa-chevron-down hw-accordion-icon"></i>
+                </div>
+              </button>
+              <div class="hw-accordion-content">
+                ${item.hwWords ? `
+                  <div class="mini-vocab-grid">
+                    ${item.hwWords.map(hw => `
+                      <div class="mini-vocab-card">
+                        <div class="mini-vocab-top">
+                          <span class="mini-word">${hw.num ? hw.num + '. ' : ''}${hw.word}</span>
+                          <span class="mini-hindi">${hw.hindi}</span>
+                        </div>
+                        <div class="mini-eng">${hw.eng}</div>
+                      </div>
+                    `).join('')}
+                  </div>
+                ` : ''}
+                ${item.hwSections ? item.hwSections.map(sec => `
+                  <h4 style="color:var(--gold-light); font-size:0.9rem; margin:12px 0 8px;">${sec.title}</h4>
+                  <div class="mini-vocab-grid">
+                    ${sec.items.map(sub => `
+                      <div class="mini-vocab-card">
+                        <div class="mini-vocab-top"><span class="mini-word">${sub.word}</span><span class="mini-hindi">${sub.hindi}</span></div>
+                        <div class="mini-eng">${sub.eng}</div>
+                      </div>
+                    `).join('')}
+                  </div>
+                `).join('') : ''}
+                ${item.hwIdioms ? `
+                  <h4 style="color:var(--cyan); font-size:0.9rem; margin:14px 0 8px;"><i class="fa-solid fa-lightbulb"></i> Cluster Idioms</h4>
+                  <div class="mini-idiom-grid">
+                    ${item.hwIdioms.map(idm => `
+                      <div class="mini-idiom-card">
+                        <div class="mini-idiom-phrase"><i class="fa-solid fa-bolt"></i> ${idm.phrase}</div>
+                        <div class="mini-idiom-eng">${idm.eng}</div>
+                        <div class="mini-idiom-hin">${idm.hin}</div>
+                      </div>
+                    `).join('')}
+                  </div>
+                ` : ''}
+              </div>
+            </div>
+          ` : ''}
+        </section>
+      `).join('');
+    }
+
+    // 2. Stories Module Renderer
+    function renderStoriesModule(stories) {
+      const container = document.getElementById('storiesContentContainer');
+      container.innerHTML = stories.map(story => `
+        <article class="story-card-wrapper" id="${story.id}">
+          <div class="story-hero-header">
+            <div class="story-hero-title">
+              <i class="fa-solid fa-feather-pointed" style="color:var(--gold-light);"></i>
+              ${story.title}
+            </div>
+            <button class="action-reveal-btn" onclick="speakStory('${story.id}-text')"><i class="fa-solid fa-volume-high"></i> Read Aloud</button>
+          </div>
+          <div class="story-body-box" id="${story.id}-text">
+            ${story.bodyHtml}
+          </div>
+          <div class="moral-banner">
+            <i class="fa-solid fa-award moral-icon"></i>
+            <div>
+              <div class="moral-heading">Moral of the Story</div>
+              <div class="moral-desc">${story.moral}</div>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    // 3. Vault (OWS, Phrasal, Idioms) Renderer
+    function renderDeckModule(owsList, phrasalList, idiomsList) {
+      const container = document.getElementById('deckContentContainer');
+      container.innerHTML = `
+        <div style="margin-bottom:28px;">
+          <h3 style="font-family:var(--font-display); font-size:1.3rem; color:var(--gold-light); margin-bottom:14px; display:flex; align-items:center; gap:8px;">
+            <i class="fa-solid fa-font"></i> ${owsList.length} One-Word Substitutions
+          </h3>
+          <div class="master-grid-2col">
+            ${owsList.map(o => `
+              <div class="deck-card ${o.term.includes('✍️') ? 'hw-badge-style' : ''}">
+                <div>
+                  <div class="deck-card-top">
+                    <span class="deck-card-term"><i class="fa-solid fa-bookmark"></i> ${o.term}</span>
+                    <span class="deck-card-hindi">${o.hindi}</span>
+                  </div>
+                  <p class="deck-card-eng" style="margin-top:6px;">${o.eng}</p>
+                </div>
+                <div class="deck-card-example">${o.example}</div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+
+        <div style="margin-bottom:28px;">
+          <h3 style="font-family:var(--font-display); font-size:1.3rem; color:var(--pink); margin-bottom:14px; display:flex; align-items:center; gap:8px;">
+            <i class="fa-solid fa-bolt"></i> ${phrasalList.length} High-Yield Phrasal Verbs
+          </h3>
+          <div class="master-grid-2col">
+            ${phrasalList.map(p => `
+              <div class="deck-card">
+                <div>
+                  <div class="deck-card-top">
+                    <span class="deck-card-term">${p.term}</span>
+                    <span class="deck-card-hindi">${p.hindi}</span>
+                  </div>
+                  <p class="deck-card-eng" style="margin-top:6px;">${p.eng}</p>
+                </div>
+                <div class="deck-card-example"><strong>Example:</strong> ${p.example}</div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+
+        <div>
+          <h3 style="font-family:var(--font-display); font-size:1.3rem; color:var(--cyan); margin-bottom:14px; display:flex; align-items:center; gap:8px;">
+            <i class="fa-solid fa-heart"></i> ${idiomsList.length} Idioms & Phrases
+          </h3>
+          <div class="master-grid-2col">
+            ${idiomsList.map(i => `
+              <div class="deck-card">
+                <div class="deck-card-top">
+                  <span class="deck-card-term"><i class="fa-solid fa-lightbulb"></i> ${i.phrase}</span>
+                  <span class="deck-card-hindi">${i.hindi}</span>
+                </div>
+                <p class="deck-card-eng" style="margin-top:6px;">${i.eng}</p>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    // 4. Editorial Skimming & RC Module Renderer
+    function renderEditorialModule(article) {
+      const container = document.getElementById('editorialContentContainer');
+      container.innerHTML = `
+        <article class="article-container">
+          <h2 class="article-headline"><i class="fa-solid fa-trophy" style="color:var(--gold-light);"></i> ${article.headline}</h2>
+          ${article.paragraphs.map(p => `<div class="article-paragraph">${p}</div>`).join('')}
+        </article>
+
+        <div style="margin-bottom:28px;">
+          <h3 style="font-family:var(--font-display); font-size:1.3rem; color:var(--gold-light); margin-bottom:14px; display:flex; align-items:center; gap:8px;">
+            <i class="fa-solid fa-list-ol"></i> 15+ Essential WTC Vocab & Terms
+          </h3>
+          <div class="mini-vocab-grid">
+            ${article.vocab15.map(v => `
+              <div class="mini-vocab-card">
+                <div class="mini-vocab-top"><span class="mini-word">${v.num}. ${v.word}</span><span class="mini-hindi">${v.hindi}</span></div>
+                <div class="mini-eng">${v.eng}</div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+
+        <div>
+          <h3 style="font-family:var(--font-display); font-size:1.3rem; color:var(--cyan); margin-bottom:14px; display:flex; align-items:center; gap:8px;">
+            <i class="fa-solid fa-clipboard-check"></i> Skimming RC Questions & Elimination Logic
+          </h3>
+          ${article.rcQuestions.map(q => `
+            <div class="rc-question-pane">
+              <div class="rc-q-title"><strong>${q.question}</strong></div>
+              <div class="rc-option-group">
+                ${q.options.map(opt => `
+                  <div class="rc-option-row" data-correct="${opt.isCorrect}" onclick="checkRcOpt(this, ${opt.isCorrect}, '${q.id}-exp')">
+                    ${opt.text}
+                  </div>
+                `).join('')}
+              </div>
+              <button class="action-reveal-btn" onclick="toggleRcExp('${q.id}-exp')"><i class="fa-solid fa-eye"></i> View Elimination Rationale</button>
+              <div class="rc-explanation-card" id="${q.id}-exp">
+                <strong>Elimination Logic:</strong><br>${q.explanation}
+              </div>
+            </div>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    // 5. Grammar Module Renderer
+    function renderGrammarModule(grammarData) {
+      const container = document.getElementById('grammarContentContainer');
+      container.innerHTML = `
+        ${grammarData.errorQuestions.map(eq => `
+          <div class="error-spot-card">
+            <div class="error-card-top-title">
+              <span><strong>Question ${eq.qNum}:</strong> Spot the Error Part</span>
+              <span style="color:${eq.status.includes('No Error') ? 'var(--success)' : 'var(--danger)'}; font-size:0.85rem;">
+                ${eq.status}
+              </span>
+            </div>
+            ${eq.parts.map(p => `
+              <div class="error-part-row ${p.isError ? 'error-highlight' : p.isCorrectTag ? 'correct-highlight' : ''}">
+                ${p.part} ${p.text}
+              </div>
+            `).join('')}
+            <div style="margin-top:10px;">
+              <div class="teacher-note-tag"><i class="fa-solid fa-bolt"></i> ${eq.idiomNote}</div>
+            </div>
+            <div class="error-explanation-badge" style="${eq.status.includes('No Error') ? '' : 'background:var(--danger-bg); border-color:var(--danger-border); color:#fca5a5;'}">
+              <strong>Grammar Analysis:</strong> ${eq.explanation}
+            </div>
+          </div>
+        `).join('')}
+
+        <div class="golden-rule-banner">
+          <div class="golden-rule-title"><i class="fa-solid fa-crown"></i> ${grammarData.goldenRule.title}</div>
+          <p style="font-size:0.98rem; line-height:1.6; margin-bottom:10px;">• <strong>Rule:</strong> ${grammarData.goldenRule.ruleText}</p>
+          <div style="background:var(--bg-surface); padding:12px 14px; border-radius:var(--radius-sm); border-left:3px solid var(--gold-light); font-family:var(--font-mono); font-size:0.92rem;">
+            ❌ Incorrect: <em>${grammarData.goldenRule.incorrectExample}</em><br>
+            ✅ Correct: <em>${grammarData.goldenRule.correctExample}</em>
+          </div>
+        </div>
+      `;
+    }
+
+    // 6. Quiz Module Renderer
+    function renderQuizModule(quizData) {
+      const container = document.getElementById('quizContentContainer');
+      container.innerHTML = `
+        <div class="quiz-arena-header">
+          <div>
+            <h2 style="font-family:var(--font-display); font-size:1.3rem; font-weight:800; color:var(--text-primary);">
+              <i class="fa-solid fa-bolt" style="color:var(--gold-light);"></i> 10 Fill in the Blanks Vocabulary Challenge
+            </h2>
+            <p style="font-size:0.85rem; color:var(--text-secondary);">Type the correct word or click from the word pool below!</p>
+          </div>
+          <div style="display:flex; align-items:center; gap:10px;">
+            <div class="quiz-score-badge" id="quizScoreDisplay">Score: 0 / 10</div>
+            <button class="action-reveal-btn" onclick="revealAllQuizAnswers()"><i class="fa-solid fa-eye"></i> Show All Answers</button>
+          </div>
+        </div>
+
+        <div class="word-bank-tray">
+          <div class="word-bank-title"><i class="fa-solid fa-vault"></i> Word Bank (Click word to copy to active input)</div>
+          <div class="word-chips-pool" id="wordBankChips">
+            ${quizData.wordBank.map(w => `
+              <span class="bank-chip" onclick="insertWordIntoActiveInput('${w}')">${w}</span>
+            `).join('')}
+          </div>
+        </div>
+
+        <div id="quizQuestionsContainer">
+          ${quizData.questions.map(q => `
+            <div class="fill-quiz-item" data-ans="${q.answer.toLowerCase()}">
+              <p class="fill-sentence-text">
+                <strong>${q.qNum}.</strong> ${q.sentencePre} 
+                <input type="text" class="fill-input-field" placeholder="Type word..." id="qinput-${q.qNum}" onfocus="setActiveQuizInput(this)" onkeypress="handleQuizEnter(event, ${q.qNum})" /> 
+                ${q.sentencePost} 
+                <button class="btn-quiz-check" onclick="checkFillQuestion(${q.qNum})">Check</button>
+              </p>
+              <div class="fill-feedback-box" id="qfb-${q.qNum}"></div>
+            </div>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    /* ==========================================================================
+       MODAL & INTERACTION HANDLERS
+       ========================================================================== */
+    function openCalendarModal() {
+      const modal = document.getElementById('calendarModal');
+      const list = document.getElementById('dateArchiveList');
+      const dates = Object.keys(DAILY_DATABASE).sort().reverse();
+
+      list.innerHTML = dates.map(d => {
+        const item = DAILY_DATABASE[d];
+        const isDone = completedDates.includes(d);
+        return `
+          <div class="archive-day-card" onclick="loadDateEdition('${d}'); closeCalendarModal();">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <strong style="color:var(--cyan); font-family:var(--font-display);">${item.displayDate}</strong>
+              <span style="font-size:0.75rem; color:${isDone ? 'var(--success)' : 'var(--gold-light)'};">
+                ${isDone ? '<i class="fa-solid fa-circle-check"></i> Done' : '<i class="fa-solid fa-circle-dot"></i> Available'}
+              </span>
+            </div>
+            <p style="font-size:0.8rem; color:var(--text-secondary); margin-top:4px; line-height:1.3;">${item.editionTitle}</p>
+          </div>
+        `;
+      }).join('');
+
+      modal.style.display = 'flex';
+    }
+
+    function closeCalendarModal() {
+      document.getElementById('calendarModal').style.display = 'none';
+    }
+
+    function openWordModal(word, pos, hindi, english) {
+      const modal = document.getElementById('wordModal');
+      const content = document.getElementById('modalContent');
+      
+      content.innerHTML = `
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+          <div>
+            <h3 style="font-family:var(--font-display); font-size:1.6rem; font-weight:900; color:var(--cyan);">${word}</h3>
+            <span class="pos-tag">${pos}</span>
+          </div>
+          <button class="tool-btn" onclick="speakText('${word}')" title="Pronounce"><i class="fa-solid fa-volume-high"></i></button>
+        </div>
+        <div class="hindi-pill" style="margin-bottom:14px; width:100%;"><i class="fa-solid fa-language"></i> ${hindi}</div>
+        <div class="info-pane" style="background:var(--bg-surface);">
+          <div class="pane-header"><i class="fa-solid fa-circle-info"></i> Meaning</div>
+          <p class="pane-text">${english}</p>
+        </div>
+        <div style="display:flex; justify-content:flex-end; margin-top:16px;">
+          <button class="action-reveal-btn" onclick="closeWordModal()"><i class="fa-solid fa-check"></i> Got It</button>
+        </div>
+      `;
+      modal.style.display = 'flex';
+    }
+
+    function closeWordModal() {
+      document.getElementById('wordModal').style.display = 'none';
+    }
+
+    function showToast(message, isSuccess = true) {
+      const toast = document.getElementById('toast');
+      const toastMsg = document.getElementById('toastMsg');
+      const toastIcon = document.getElementById('toastIcon');
+      
+      toastMsg.innerText = message;
+      toastIcon.className = isSuccess ? 'fa-solid fa-circle-check' : 'fa-solid fa-triangle-exclamation';
+      toastIcon.style.color = isSuccess ? 'var(--success)' : 'var(--danger)';
+      
+      toast.classList.add('show');
+      setTimeout(() => toast.classList.remove('show'), 2200);
+    }
+
+    function switchTab(tabId) {
+      document.querySelectorAll('.tab-view-content').forEach(view => view.classList.remove('active'));
+      document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+      document.querySelectorAll('.bottom-nav-item').forEach(btn => btn.classList.remove('active'));
+
+      const targetView = document.getElementById(`tab-${tabId}`);
+      if (targetView) {
+        targetView.classList.add('active');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        if (btn.getAttribute('onclick')?.includes(tabId)) btn.classList.add('active');
+      });
+
+      document.querySelectorAll('.bottom-nav-item').forEach(btn => {
+        if (btn.getAttribute('onclick')?.includes(tabId)) btn.classList.add('active');
+      });
+
+      if (tabId === 'bookmarks') renderBookmarks();
+    }
+
+    function adjustFontSize(delta) {
+      let currentScale = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--font-scale')) || 1;
+      currentScale = Math.min(Math.max(currentScale + delta, 0.85), 1.35);
+      document.documentElement.style.setProperty('--font-scale', currentScale);
+      showToast(`Font scale: ${Math.round(currentScale * 100)}%`);
+    }
+
+    function cycleTheme() {
+      currentThemeIndex = (currentThemeIndex + 1) % themes.length;
+      const nextTheme = themes[currentThemeIndex];
+      document.documentElement.setAttribute('data-theme', nextTheme);
+      
+      const themeBtn = document.getElementById('themeBtn');
+      if (nextTheme === 'light') themeBtn.innerHTML = '<i class="fa-solid fa-sun"></i>';
+      else if (nextTheme === 'sepia') themeBtn.innerHTML = '<i class="fa-solid fa-book-open"></i>';
+      else if (nextTheme === 'oled') themeBtn.innerHTML = '<i class="fa-solid fa-circle"></i>';
+      else themeBtn.innerHTML = '<i class="fa-solid fa-moon"></i>';
+
+      showToast(`Theme: ${nextTheme.toUpperCase()}`);
+    }
+
+    function speakText(text) {
+      if ('speechSynthesis' in window) {
+        window.speechSynthesis.cancel();
+        const utterance = new SpeechSynthesisUtterance(text);
+        utterance.rate = 0.88;
+        utterance.lang = 'en-US';
+        window.speechSynthesis.speak(utterance);
+        showToast(`Pronouncing: "${text}"`);
+      }
+    }
+
+    function speakStory(elemId) {
+      const elem = document.getElementById(elemId);
+      if (elem && 'speechSynthesis' in window) {
+        window.speechSynthesis.cancel();
+        const text = elem.innerText.replace(/✍️.*?\n/g, ' ');
+        const utterance = new SpeechSynthesisUtterance(text);
+        utterance.rate = 0.95;
+        utterance.lang = 'en-US';
+        window.speechSynthesis.speak(utterance);
+        showToast('Reading story aloud...');
+      }
+    }
+
+    function copyToClipboard(title, meaning) {
+      const formatted = `${title} • ${meaning}`;
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(formatted).then(() => {
+          showToast(`Copied "${title}" to clipboard!`);
+        });
+      }
+    }
+
+    function toggleHwAccordion(btn) {
+      btn.classList.toggle('collapsed');
+    }
+
+    function handleGlobalSearch() {
+      const q = document.getElementById('globalSearchInput').value.toLowerCase().trim();
+      const clearBtn = document.getElementById('searchClearBtn');
+      clearBtn.style.display = q ? 'block' : 'none';
+
+      const cards = document.querySelectorAll('.word-card, .deck-card, .mini-vocab-card, .fill-quiz-item, .error-spot-card');
+      cards.forEach(card => {
+        const text = card.innerText.toLowerCase();
+        card.style.display = (!q || text.includes(q)) ? '' : 'none';
+      });
+    }
+
+    function clearGlobalSearch() {
+      const input = document.getElementById('globalSearchInput');
+      input.value = '';
+      handleGlobalSearch();
+      input.focus();
+    }
+
+    function setWordFilter(filterType) {
+      document.querySelectorAll('.filter-pill').forEach(btn => btn.classList.remove('active'));
+      event.target.classList.add('active');
+
+      const wordCards = document.querySelectorAll('.word-card');
+      if (filterType === 'all') {
+        wordCards.forEach(c => c.style.display = '');
+        showToast('Showing all items');
+        return;
+      }
+
+      if (filterType === 'handwritten') {
+        wordCards.forEach(c => {
+          c.style.display = c.getAttribute('data-hw') === 'true' ? '' : 'none';
+        });
+        showToast('Filtered: Handwritten Clusters');
+        return;
+      }
+
+      wordCards.forEach(c => {
+        const pos = c.getAttribute('data-pos');
+        c.style.display = pos === filterType ? '' : 'none';
+      });
+      showToast(`Filtered: ${filterType.toUpperCase()}`);
+    }
+
+    function checkRcOpt(elem, isCorrect, expId) {
+      const parent = elem.parentElement;
+      parent.querySelectorAll('.rc-option-row').forEach(opt => opt.classList.remove('correct-picked', 'wrong-picked'));
+
+      if (isCorrect) {
+        elem.classList.add('correct-picked');
+        showToast('Correct Answer! 🎉');
+      } else {
+        elem.classList.add('wrong-picked');
+        const correctOpt = parent.querySelector('[data-correct="true"]');
+        if (correctOpt) correctOpt.classList.add('correct-picked');
+        showToast('Incorrect option selected', false);
+      }
+      document.getElementById(expId).style.display = 'block';
+    }
+
+    function toggleRcExp(expId) {
+      const exp = document.getElementById(expId);
+      exp.style.display = exp.style.display === 'block' ? 'none' : 'block';
+    }
+
+    function setActiveQuizInput(inputElem) {
+      activeQuizInput = inputElem;
+    }
+
+    function insertWordIntoActiveInput(word) {
+      if (activeQuizInput) {
+        activeQuizInput.value = word;
+        activeQuizInput.focus();
+        showToast(`Selected "${word}"`);
+      } else {
+        showToast('Please click inside a question blank first');
+      }
+    }
+
+    function handleQuizEnter(event, qNum) {
+      if (event.key === 'Enter') checkFillQuestion(qNum);
+    }
+
+    function checkFillQuestion(qNum) {
+      const item = document.querySelectorAll('.fill-quiz-item')[qNum - 1];
+      const correctAns = item.getAttribute('data-ans').toLowerCase();
+      const input = document.getElementById(`qinput-${qNum}`);
+      const fb = document.getElementById(`qfb-${qNum}`);
+      const userVal = input.value.trim().toLowerCase();
+
+      if (!userVal) {
+        showToast('Please type an answer first', false);
+        return;
+      }
+
+      if (userVal === correctAns) {
+        input.className = 'fill-input-field correct';
+        fb.style.display = 'block';
+        fb.style.background = 'var(--success-bg)';
+        fb.style.color = '#34d399';
+        fb.innerHTML = `<i class="fa-solid fa-circle-check"></i> Correct! (${correctAns.toUpperCase()})`;
+        showToast(`Q${qNum} Correct!`);
+      } else {
+        input.className = 'fill-input-field incorrect';
+        fb.style.display = 'block';
+        fb.style.background = 'var(--danger-bg)';
+        fb.style.color = '#f87171';
+        fb.innerHTML = `<i class="fa-solid fa-circle-xmark"></i> Incorrect. Correct word is: <strong>${correctAns.toUpperCase()}</strong>`;
+        showToast(`Q${qNum} Incorrect`, false);
+      }
+
+      calculateQuizScore();
+    }
+
+    function calculateQuizScore() {
+      const correctInputs = document.querySelectorAll('.fill-input-field.correct').length;
+      document.getElementById('quizScoreDisplay').innerText = `Score: ${correctInputs} / 10`;
+    }
+
+    function revealAllQuizAnswers() {
+      const items = document.querySelectorAll('.fill-quiz-item');
+      items.forEach((item, idx) => {
+        const correctAns = item.getAttribute('data-ans');
+        const input = document.getElementById(`qinput-${idx + 1}`);
+        const fb = document.getElementById(`qfb-${idx + 1}`);
+        input.value = correctAns;
+        input.className = 'fill-input-field correct';
+        fb.style.display = 'block';
+        fb.style.background = 'var(--success-bg)';
+        fb.style.color = '#34d399';
+        fb.innerHTML = `<i class="fa-solid fa-circle-check"></i> Answer: <strong>${correctAns.toUpperCase()}</strong>`;
+      });
+      calculateQuizScore();
+      showToast('All 10 answers revealed!');
+    }
+
+    function toggleBookmark(word, pos, hindi, meaning) {
+      const existsIdx = savedBookmarks.findIndex(b => b.word === word);
+      if (existsIdx >= 0) {
+        savedBookmarks.splice(existsIdx, 1);
+        showToast(`Removed "${word}" from Starred Deck`);
+      } else {
+        savedBookmarks.push({ word, pos, hindi, meaning, date: currentSelectedDate });
+        showToast(`Saved "${word}" to Starred Deck! ⭐`);
+      }
+
+      localStorage.setItem('editorial_bookmarks', JSON.stringify(savedBookmarks));
+      updateSavedCount();
+      syncBookmarkButtons();
+    }
+
+    function updateSavedCount() {
+      document.getElementById('savedCount').innerText = savedBookmarks.length;
+    }
+
+    function syncBookmarkButtons() {
+      document.querySelectorAll('.bookmark-btn').forEach(btn => {
+        const word = btn.getAttribute('data-word');
+        const isSaved = savedBookmarks.some(b => b.word === word);
+        if (isSaved) {
+          btn.classList.add('bookmarked');
+          btn.innerHTML = '<i class="fa-solid fa-star"></i>';
+        } else {
+          btn.classList.remove('bookmarked');
+          btn.innerHTML = '<i class="fa-regular fa-star"></i>';
+        }
+      });
+    }
+
+    function renderBookmarks() {
+      const container = document.getElementById('bookmarkedWordsList');
+      if (!savedBookmarks.length) {
+        container.innerHTML = `
+          <div style="grid-column: 1 / -1; text-align: center; padding: 40px 20px; color: var(--text-muted);">
+            <i class="fa-regular fa-star" style="font-size: 2.5rem; margin-bottom: 12px; display: block;"></i>
+            <h3>No words starred yet!</h3>
+            <p style="font-size: 0.9rem; margin-top: 6px;">Tap the star icon on any vocabulary card across any daily notes to curate your revision deck.</p>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = savedBookmarks.map(b => `
+        <div class="deck-card">
+          <div>
+            <div class="deck-card-top">
+              <span class="deck-card-term"><i class="fa-solid fa-bookmark" style="color:var(--gold-light);"></i> ${b.word}</span>
+              <span class="deck-card-hindi">${b.hindi}</span>
+            </div>
+            <div style="display:flex; justify-content:space-between; align-items:center; margin:4px 0;">
+              <span class="pos-tag">${b.pos}</span>
+              <span style="font-size:0.72rem; color:var(--text-muted);">${b.date || ''}</span>
+            </div>
+            <p class="deck-card-eng">${b.meaning}</p>
+          </div>
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-top:8px;">
+            <button class="action-reveal-btn" onclick="speakText('${b.word}')"><i class="fa-solid fa-volume-high"></i> Pronounce</button>
+            <button class="tool-btn" onclick="toggleBookmark('${b.word}')" title="Remove"><i class="fa-solid fa-trash" style="color:#f87171;"></i></button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function clearAllBookmarks() {
+      if (confirm('Are you sure you want to clear all starred words?')) {
+        savedBookmarks = [];
+        localStorage.removeItem('editorial_bookmarks');
+        updateSavedCount();
+        syncBookmarkButtons();
+        renderBookmarks();
+        showToast('Cleared all starred words');
+      }
+    }
+  </script>
+</body>
+</html>
