@@ -3457,7 +3457,6 @@
         </div>`;
         return;
       }
-      const container = document.getElementById('storiesContentContainer');
       container.innerHTML = stories.map(story => `
         <article class="story-card-wrapper" id="${story.id}">
           <div class="story-hero-header">
@@ -3495,7 +3494,6 @@
         </div>`;
         return;
       }
-      const container = document.getElementById('deckContentContainer');
       container.innerHTML = `
         <div style="margin-bottom:28px;">
           <h3 style="font-family:var(--font-display); font-size:1.3rem; color:var(--gold-light); margin-bottom:14px; display:flex; align-items:center; gap:8px;">
